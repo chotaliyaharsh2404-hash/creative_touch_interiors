@@ -32,7 +32,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 recordQuoteStatusHistory($conn, $quote_id, $prev_status, $new_status, 'admin', $_SESSION['admin_name'] ?? 'Admin', $comment);
                 $success = "Quote status updated to " . ucfirst(str_replace('_', ' ', $new_status)) . "!";
             } else {
-                $error = "Failed to update status: " . $conn->error;
+                error_log("Failed to update quote status: " . $conn->error);
+                $error = "Failed to update status. Please try again.";
             }
         }
 

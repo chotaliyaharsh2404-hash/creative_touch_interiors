@@ -1,0 +1,192 @@
+"Serial Number","File Name","Full Path",Extension,"File Size",Status,Evidence,Recommendation
+1,add-phase.md,.agent/workflows/add-phase.md,MD,"1.99 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+2,add-todo.md,.agent/workflows/add-todo.md,MD,"1.59 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+3,audit-milestone.md,.agent/workflows/audit-milestone.md,MD,"2.45 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+4,check-todos.md,.agent/workflows/check-todos.md,MD,"1.94 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+5,complete-milestone.md,.agent/workflows/complete-milestone.md,MD,"4.85 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+6,debug.md,.agent/workflows/debug.md,MD,"6.36 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+7,discuss-phase.md,.agent/workflows/discuss-phase.md,MD,"2.82 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+8,execute.md,.agent/workflows/execute.md,MD,"11.39 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+9,help.md,.agent/workflows/help.md,MD,"3.45 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+10,insert-phase.md,.agent/workflows/insert-phase.md,MD,"2.7 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+11,install.md,.agent/workflows/install.md,MD,"5.48 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+12,list-phase-assumptions.md,.agent/workflows/list-phase-assumptions.md,MD,"2.11 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+13,map.md,.agent/workflows/map.md,MD,"9.62 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+14,new-milestone.md,.agent/workflows/new-milestone.md,MD,"3.59 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+15,new-project.md,.agent/workflows/new-project.md,MD,"9.47 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+16,pause.md,.agent/workflows/pause.md,MD,"4.52 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+17,plan-milestone-gaps.md,.agent/workflows/plan-milestone-gaps.md,MD,"2.42 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+18,plan.md,.agent/workflows/plan.md,MD,"12.33 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+19,progress.md,.agent/workflows/progress.md,MD,"2.49 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+20,remove-phase.md,.agent/workflows/remove-phase.md,MD,"2.92 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+21,research-phase.md,.agent/workflows/research-phase.md,MD,"3.83 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+22,resume.md,.agent/workflows/resume.md,MD,"3.75 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+23,sprint.md,.agent/workflows/sprint.md,MD,"4.51 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+24,update.md,.agent/workflows/update.md,MD,"5.57 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+25,verify.md,.agent/workflows/verify.md,MD,"7.26 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+26,web-search.md,.agent/workflows/web-search.md,MD,"3.13 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+27,whats-new.md,.agent/workflows/whats-new.md,MD,"2.56 KB","IN USE","IDE / AI workflow & configuration file (.agent/).",Keep
+28,gsd-debugger.md,.agents/agents/gsd-debugger.md,MD,"3.49 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+29,gsd-executor.md,.agents/agents/gsd-executor.md,MD,"4.22 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+30,gsd-planner.md,.agents/agents/gsd-planner.md,MD,"2.82 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+31,gsd-researcher.md,.agents/agents/gsd-researcher.md,MD,"3.5 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+32,gsd-verifier.md,.agents/agents/gsd-verifier.md,MD,"3.25 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+33,SKILL.md,.agents/skills/codebase-mapper/SKILL.md,MD,"4.69 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+34,SKILL.md,.agents/skills/context-compressor/SKILL.md,MD,"4.54 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+35,SKILL.md,.agents/skills/context-fetch/SKILL.md,MD,"4.13 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+36,SKILL.md,.agents/skills/context-health-monitor/SKILL.md,MD,"3.09 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+37,SKILL.md,.agents/skills/debugger/SKILL.md,MD,"7.35 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+38,SKILL.md,.agents/skills/empirical-validation/SKILL.md,MD,"2.63 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+39,SKILL.md,.agents/skills/executor/SKILL.md,MD,"13.02 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+40,SKILL.md,.agents/skills/plan-checker/SKILL.md,MD,"6.48 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+41,SKILL.md,.agents/skills/planner/SKILL.md,MD,"12.95 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+42,SKILL.md,.agents/skills/subagent-delegation/SKILL.md,MD,"6.84 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+43,SKILL.md,.agents/skills/token-budget/SKILL.md,MD,"3.71 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+44,SKILL.md,.agents/skills/verifier/SKILL.md,MD,"10.29 KB","IN USE","IDE / AI workflow & configuration file (.agents/).",Keep
+45,GEMINI.md,.gemini/GEMINI.md,MD,"1.87 KB","IN USE","IDE / AI workflow & configuration file (.gemini/).",Keep
+46,launch.json,.vscode/launch.json,JSON,"0.47 KB","IN USE","IDE / AI workflow & configuration file (.vscode/).",Keep
+47,CHANGELOG.md,CHANGELOG.md,MD,"37.01 KB","IN USE","Project documentation / version metadata.",Keep
+48,"Creative Touch Interiors — Project Presentation.pptx","Creative Touch Interiors — Project Presentation.pptx",PPTX,"242.85 KB","MANUAL CHECK","Academic/project presentation or report document (Creative Touch Interiors — Project Presentation.pptx), not loaded by web runtime.","Keep (project deliverable) or archive outside webroot"
+49,Creative_Touch_Interiors_Project_Report_Actual_Diagrams.docx,Creative_Touch_Interiors_Project_Report_Actual_Diagrams.docx,DOCX,"894.25 KB","MANUAL CHECK","Academic/project presentation or report document (Creative_Touch_Interiors_Project_Report_Actual_Diagrams.docx), not loaded by web runtime.","Keep (project deliverable) or archive outside webroot"
+50,README.md,README.md,MD,"29.91 KB","IN USE","Project documentation / version metadata.",Keep
+51,VERSION,VERSION,(NONE),"0.01 KB","IN USE","Project documentation / version metadata.",Keep
+52,WHATS_NEW.md,WHATS_NEW.md,MD,"28.99 KB","IN USE","Project documentation / version metadata.",Keep
+53,about.php,about.php,PHP,"14.15 KB","IN USE","Active application route/page; referenced in README.md, admin/announcement_preview.php, blog.php, includes/footer.php",Keep
+54,announcement_preview.php,admin/announcement_preview.php,PHP,"15.08 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcements.php",Keep
+55,announcements.php,admin/announcements.php,PHP,"61.63 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+56,blog.php,admin/blog.php,PHP,"41.69 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/announcement_preview.php, admin/includes/sidebar.php",Keep
+57,consultations.php,admin/consultations.php,PHP,"59.8 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/includes/sidebar.php",Keep
+58,contact_inquiries.php,admin/contact_inquiries.php,PHP,"45.42 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/dashboard.php, admin/includes/header.php",Keep
+59,dashboard.php,admin/dashboard.php,PHP,"47.95 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, admin/announcement_preview.php, admin/announcements.php",Keep
+60,gallery.php,admin/gallery.php,PHP,"44.07 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+61,footer.php,admin/includes/footer.php,PHP,"1 KB","IN USE","Included/referenced in README.md, about.php, admin/announcements.php, admin/dashboard.php, admin/profile.php",Keep
+62,header.php,admin/includes/header.php,PHP,"29.59 KB","IN USE","Included/referenced in CHANGELOG.md, README.md, WHATS_NEW.md, about.php, admin/announcements.php",Keep
+63,sidebar.php,admin/includes/sidebar.php,PHP,"20.79 KB","IN USE","Included/referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcements.php, admin/blog.php",Keep
+64,leads.php,admin/leads.php,PHP,"43.91 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/dashboard.php, admin/includes/header.php",Keep
+65,login.php,admin/login.php,PHP,"17.8 KB","IN USE","Active application route/page; referenced in README.md, admin/consultations.php, admin/contact_inquiries.php, admin/dashboard.php",Keep
+66,logout.php,admin/logout.php,PHP,"0.44 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, admin/includes/header.php, admin/includes/sidebar.php",Keep
+67,profile.php,admin/profile.php,PHP,"38.14 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/includes/header.php",Keep
+68,projects.php,admin/projects.php,PHP,"52.84 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+69,quote_details.php,admin/quote_details.php,PHP,"75.55 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/dashboard.php",Keep
+70,quotes.php,admin/quotes.php,PHP,"35.88 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/dashboard.php",Keep
+71,services.php,admin/services.php,PHP,"49.13 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+72,settings.php,admin/settings.php,PHP,"27.83 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/includes/header.php",Keep
+73,team.php,admin/team.php,PHP,"27.99 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/includes/sidebar.php",Keep
+74,testimonials.php,admin/testimonials.php,PHP,"33.83 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/includes/sidebar.php",Keep
+75,users.php,admin/users.php,PHP,"63.03 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/includes/sidebar.php",Keep
+76,announcement.php,announcement.php,PHP,"12.89 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+77,announcements.php,announcements.php,PHP,"19.33 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+78,blog.php,blog.php,PHP,"36.49 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, admin/announcement_preview.php, admin/blog.php",Keep
+79,consultation.php,consultation.php,PHP,"126.83 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, about.php",Keep
+80,contact.php,contact.php,PHP,"15.05 KB","IN USE","Active application route/page; referenced in README.md, WHATS_NEW.md, about.php, admin/announcement_preview.php",Keep
+81,"creative_touch_interiors (1).sql","creative_touch_interiors (1).sql",SQL,"57.42 KB","MANUAL CHECK","No direct code reference found.",Investigate
+82,spatial-3d.css,css/spatial-3d.css,CSS,"93 KB","IN USE","Loaded/referenced in README.md, admin/announcement_preview.php, admin/announcements.php, admin/blog.php, admin/consultations.php",Keep
+83,style.css,css/style.css,CSS,"46.53 KB","IN USE","Loaded/referenced in README.md, admin/announcement_preview.php, admin/announcements.php, admin/blog.php, admin/consultations.php",Keep
+84,RELEASE_NOTES.md,docs/RELEASE_NOTES.md,MD,"25.75 KB","IN USE","Project documentation / version metadata.",Keep
+85,forgot_password.php,forgot_password.php,PHP,"28.87 KB","IN USE","Active application route/page; referenced in README.md, login.php, reset_password.php",Keep
+86,gallery.php,gallery.php,PHP,"10.77 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+87,config.php,includes/config.php,PHP,"33.84 KB","IN USE","Included/referenced in CHANGELOG.md, README.md, WHATS_NEW.md, about.php, admin/announcement_preview.php",Keep
+88,footer.php,includes/footer.php,PHP,"7.95 KB","IN USE","Included/referenced in README.md, about.php, admin/announcements.php, admin/dashboard.php, admin/profile.php",Keep
+89,header.php,includes/header.php,PHP,"18.27 KB","IN USE","Included/referenced in CHANGELOG.md, README.md, WHATS_NEW.md, about.php, admin/announcements.php",Keep
+90,quote_db_setup.php,includes/quote_db_setup.php,PHP,"19.5 KB","IN USE","Migration/repair module referenced in README.md",Keep
+91,quote_engine.php,includes/quote_engine.php,PHP,"43.12 KB","IN USE","Included/referenced in CHANGELOG.md, README.md, WHATS_NEW.md, docs/RELEASE_NOTES.md, includes/config.php",Keep
+92,system_repair.php,includes/system_repair.php,PHP,"26.94 KB","IN USE","Migration/repair module referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/dashboard.php, docs/RELEASE_NOTES.md",Keep
+93,upload_helper.php,includes/upload_helper.php,PHP,"16.61 KB","IN USE","Included/referenced in includes/config.php",Keep
+94,index.php,index.php,PHP,"26.76 KB","IN USE","Active application route/page; referenced in README.md, admin/announcement_preview.php, admin/login.php, blog.php",Keep
+95,script.js,js/script.js,JS,"27.49 KB","IN USE","Loaded/referenced in README.md, includes/footer.php",Keep
+96,spatial-3d.js,js/spatial-3d.js,JS,"82.77 KB","IN USE","Loaded/referenced in README.md, admin/consultations.php, admin/contact_inquiries.php, admin/gallery.php, admin/leads.php",Keep
+97,ScrollTrigger.min.js,js/vendor/ScrollTrigger.min.js,JS,"42.36 KB","IN USE","Loaded/referenced in README.md, includes/header.php",Keep
+98,chart.umd.min.js,js/vendor/chart.umd.min.js,JS,"200.67 KB","IN USE","Loaded/referenced in README.md, admin/dashboard.php",Keep
+99,gsap.min.js,js/vendor/gsap.min.js,JS,"70.52 KB","IN USE","Loaded/referenced in README.md, admin/consultations.php, admin/contact_inquiries.php, admin/gallery.php, admin/leads.php",Keep
+100,three.min.js,js/vendor/three.min.js,JS,"589.3 KB","IN USE","Loaded/referenced in README.md, admin/consultations.php, admin/contact_inquiries.php, admin/gallery.php, admin/leads.php",Keep
+101,login.php,login.php,PHP,"19.77 KB","IN USE","Active application route/page; referenced in README.md, admin/consultations.php, admin/contact_inquiries.php, admin/dashboard.php",Keep
+102,privacy.php,privacy.php,PHP,"5.73 KB","IN USE","Active application route/page; referenced in README.md, includes/footer.php, register.php",Keep
+103,profile.php,profile.php,PHP,"71.53 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/includes/header.php",Keep
+104,project.php,project.php,PHP,"14.82 KB","IN USE","Active application route/page; referenced in README.md, includes/header.php, index.php, projects.php",Keep
+105,projects.php,projects.php,PHP,"8.83 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+106,quote_details.php,quote_details.php,PHP,"61.28 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/dashboard.php",Keep
+107,quote_pdf.php,quote_pdf.php,PHP,"38.01 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/quote_details.php",Keep
+108,register.php,register.php,PHP,"22.08 KB","IN USE","Active application route/page; referenced in README.md, login.php",Keep
+109,reset_password.php,reset_password.php,PHP,"30.58 KB","IN USE","Active application route/page; referenced in README.md, forgot_password.php",Keep
+110,audit_rates.php,scratch/audit_rates.php,PHP,"0.72 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+111,audit_schema.php,scratch/audit_schema.php,PHP,"0.31 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+112,count_quotes.php,scratch/count_quotes.php,PHP,"0.15 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+113,test_base_spatial_rate_500.php,scratch/test_base_spatial_rate_500.php,PHP,"13.05 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+114,test_budget_aware_system.php,scratch/test_budget_aware_system.php,PHP,"13.29 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+115,test_design_multiplier_system.php,scratch/test_design_multiplier_system.php,PHP,"14.83 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+116,test_e2e_quote_submissions.php,scratch/test_e2e_quote_submissions.php,PHP,"6.93 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+117,test_historical_preservation.php,scratch/test_historical_preservation.php,PHP,"2.09 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+118,services.php,services.php,PHP,"11.58 KB","IN USE","Active application route/page; referenced in CHANGELOG.md, README.md, WHATS_NEW.md, admin/announcement_preview.php",Keep
+119,terms.php,terms.php,PHP,"5.08 KB","IN USE","Active application route/page; referenced in README.md, includes/footer.php, register.php",Keep
+120,.htaccess,uploads/.htaccess,HTACCESS,"0.56 KB","IN USE","Apache security guard preventing script execution in uploads/.",Keep
+121,1786885208_gallery_01.jpg,uploads/1786885208_gallery_01.jpg,JPG,"40.95 KB","IN USE","Referenced by includes/upload_helper.php (Note: exact SHA-256 duplicate of uploads/1787676496_1786885208_gallery_01.jpg)",Keep
+122,1786886853_gallery_02.jpg,uploads/1786886853_gallery_02.jpg,JPG,"33.89 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+123,1786887080_gallery_03.jpg,uploads/1786887080_gallery_03.jpg,JPG,"29.95 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+124,1786887116_gallery_04.jpg,uploads/1786887116_gallery_04.jpg,JPG,"43.75 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+125,1786887131_gallery_05.jpg,uploads/1786887131_gallery_05.jpg,JPG,"46.14 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+126,1786887149_gallery_06.jpg,uploads/1786887149_gallery_06.jpg,JPG,"23.96 KB","IN USE","Referenced by includes/system_repair.php, includes/upload_helper.php",Keep
+127,1786887168_gallery_07.jpg,uploads/1786887168_gallery_07.jpg,JPG,"32.48 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+128,1786887188_gallery_08.jpg,uploads/1786887188_gallery_08.jpg,JPG,"40.56 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+129,1786887225_gallery_09.jpg,uploads/1786887225_gallery_09.jpg,JPG,"35.06 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+130,1786887248_gallery_10.jpg,uploads/1786887248_gallery_10.jpg,JPG,"44.73 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+131,1786887286_gallery_11.jpg,uploads/1786887286_gallery_11.jpg,JPG,"45.07 KB","IN USE","Referenced by includes/system_repair.php, includes/upload_helper.php",Keep
+132,1786887299_gallery_12.jpg,uploads/1786887299_gallery_12.jpg,JPG,"28.4 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+133,1786887318_gallery_13.jpg,uploads/1786887318_gallery_13.jpg,JPG,"31.14 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+134,1786887332_gallery_14.jpg,uploads/1786887332_gallery_14.jpg,JPG,"25.22 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+135,1786887347_gallery_15.jpg,uploads/1786887347_gallery_15.jpg,JPG,"27.47 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+136,1786887368_gallery_16.jpg,uploads/1786887368_gallery_16.jpg,JPG,"26.03 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+137,1786887381_gallery_17.jpg,uploads/1786887381_gallery_17.jpg,JPG,"25.9 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+138,1786887396_gallery_18.jpg,uploads/1786887396_gallery_18.jpg,JPG,"26.03 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+139,1786887412_gallery_19.jpg,uploads/1786887412_gallery_19.jpg,JPG,"25.22 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+140,1786887426_gallery_20.jpg,uploads/1786887426_gallery_20.jpg,JPG,"22.05 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+141,1786887440_gallery_21.jpg,uploads/1786887440_gallery_21.jpg,JPG,"37.34 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+142,1786887453_gallery_22.jpg,uploads/1786887453_gallery_22.jpg,JPG,"30.78 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+143,1786887464_gallery_23.jpg,uploads/1786887464_gallery_23.jpg,JPG,"36.56 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+144,1786887479_gallery_24.jpg,uploads/1786887479_gallery_24.jpg,JPG,"27.06 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+145,1786887492_gallery_25.jpg,uploads/1786887492_gallery_25.jpg,JPG,"36.1 KB","IN USE","Referenced by includes/upload_helper.php",Keep
+146,1787676496_1786885208_gallery_01.jpg,uploads/1787676496_1786885208_gallery_01.jpg,JPG,"40.95 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/1786885208_gallery_01.jpg","Cleanup candidate"
+147,.htaccess,uploads/announcements/.htaccess,HTACCESS,"0.1 KB","IN USE","Apache security guard preventing script execution in uploads/.",Keep
+148,announcement_01883aec73cedbfeed5e2a5a6cedec9e.png,uploads/announcements/announcement_01883aec73cedbfeed5e2a5a6cedec9e.png,PNG,"1.57 MB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+149,announcement_293e7013722871d99b9f5a53f9508632.png,uploads/announcements/announcement_293e7013722871d99b9f5a53f9508632.png,PNG,"1.78 MB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/announcements/announcement_c11d38d7bc16835d40a29ff730cf95fe.png","Cleanup candidate"
+150,announcement_c11d38d7bc16835d40a29ff730cf95fe.png,uploads/announcements/announcement_c11d38d7bc16835d40a29ff730cf95fe.png,PNG,"1.78 MB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/announcements/announcement_293e7013722871d99b9f5a53f9508632.png","Cleanup candidate"
+151,admin_10_3f66745762a986c88653150b6c879a86.png,uploads/profiles/admin_10_3f66745762a986c88653150b6c879a86.png,PNG,"1.8 MB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/profiles/profile_1_1791861406.png","Cleanup candidate"
+152,admin_5_68c733c8f2a0f6c6961f033da2d33086.png,uploads/profiles/admin_5_68c733c8f2a0f6c6961f033da2d33086.png,PNG,"2.16 MB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+153,profile_13_1788700676.jpg,uploads/profiles/profile_13_1788700676.jpg,JPG,"62.05 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/profiles/profile_1_1790445750.jpg, uploads/team/member_1790445700_75aaec20.jpg, uploads/team/member_1790445703_e0954168.jpg","Cleanup candidate"
+154,profile_1_1790445750.jpg,uploads/profiles/profile_1_1790445750.jpg,JPG,"62.05 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/profiles/profile_13_1788700676.jpg, uploads/team/member_1790445700_75aaec20.jpg, uploads/team/member_1790445703_e0954168.jpg","Cleanup candidate"
+155,profile_1_1791861406.png,uploads/profiles/profile_1_1791861406.png,PNG,"1.8 MB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/profiles/admin_10_3f66745762a986c88653150b6c879a86.png","Cleanup candidate"
+156,1786727699_tropical_8.jpg,uploads/projects/1786727699_tropical_8.jpg,JPG,"43.43 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+157,1786867719_project_01.jpg,uploads/projects/1786867719_project_01.jpg,JPG,"26.65 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786867791_project_01.jpg, uploads/projects/1786869078_project_01.jpg, uploads/projects/1786869081_project_01.jpg","Cleanup candidate"
+158,1786867791_project_01.jpg,uploads/projects/1786867791_project_01.jpg,JPG,"26.65 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786867719_project_01.jpg, uploads/projects/1786869078_project_01.jpg, uploads/projects/1786869081_project_01.jpg","Cleanup candidate"
+159,1786868354_project_02.jpg,uploads/projects/1786868354_project_02.jpg,JPG,"38.12 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786868660_project_02.jpg, uploads/projects/1786868970_project_02.jpg, uploads/projects/1786869187_project_02.jpg","Cleanup candidate"
+160,1786868660_project_02.jpg,uploads/projects/1786868660_project_02.jpg,JPG,"38.12 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786868354_project_02.jpg, uploads/projects/1786868970_project_02.jpg, uploads/projects/1786869187_project_02.jpg","Cleanup candidate"
+161,1786868970_project_02.jpg,uploads/projects/1786868970_project_02.jpg,JPG,"38.12 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786868354_project_02.jpg, uploads/projects/1786868660_project_02.jpg, uploads/projects/1786869187_project_02.jpg","Cleanup candidate"
+162,1786869078_project_01.jpg,uploads/projects/1786869078_project_01.jpg,JPG,"26.65 KB","IN USE","Referenced by includes/system_repair.php, includes/upload_helper.php (Note: exact SHA-256 duplicate of uploads/projects/1786867719_project_01.jpg, uploads/projects/1786867791_project_01.jpg, uploads/projects/1786869081_project_01.jpg)",Keep
+163,1786869081_project_01.jpg,uploads/projects/1786869081_project_01.jpg,JPG,"26.65 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786867719_project_01.jpg, uploads/projects/1786867791_project_01.jpg, uploads/projects/1786869078_project_01.jpg","Cleanup candidate"
+164,1786869187_project_02.jpg,uploads/projects/1786869187_project_02.jpg,JPG,"38.12 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786868354_project_02.jpg, uploads/projects/1786868660_project_02.jpg, uploads/projects/1786868970_project_02.jpg","Cleanup candidate"
+165,1786869288_project_03.jpg,uploads/projects/1786869288_project_03.jpg,JPG,"34.17 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786869292_project_03.jpg","Cleanup candidate"
+166,1786869292_project_03.jpg,uploads/projects/1786869292_project_03.jpg,JPG,"34.17 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786869288_project_03.jpg","Cleanup candidate"
+167,1786870369_project_04.jpg,uploads/projects/1786870369_project_04.jpg,JPG,"36.35 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+168,1786870500_project_05.jpg,uploads/projects/1786870500_project_05.jpg,JPG,"40.88 KB","IN USE","Referenced by includes/system_repair.php, includes/upload_helper.php, index.php, project.php (Note: exact SHA-256 duplicate of uploads/projects/1786870692_project_05.jpg)",Keep
+169,1786870692_project_05.jpg,uploads/projects/1786870692_project_05.jpg,JPG,"40.88 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786870500_project_05.jpg","Cleanup candidate"
+170,1786879506_project_06.jpg,uploads/projects/1786879506_project_06.jpg,JPG,"29.62 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786879512_project_06.jpg","Cleanup candidate"
+171,1786879512_project_06.jpg,uploads/projects/1786879512_project_06.jpg,JPG,"29.62 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/projects/1786879506_project_06.jpg","Cleanup candidate"
+172,1786884033_project_07.jpg,uploads/projects/1786884033_project_07.jpg,JPG,"55.86 KB","IN USE","Referenced by forgot_password.php, includes/upload_helper.php, login.php, reset_password.php",Keep
+173,1786884090_project_08.jpg,uploads/projects/1786884090_project_08.jpg,JPG,"37.19 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+174,1786884144_project_09.jpg,uploads/projects/1786884144_project_09.jpg,JPG,"36.78 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+175,1786884201_project_10.jpg,uploads/projects/1786884201_project_10.jpg,JPG,"29.19 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+176,1786884258_project_11.jpg,uploads/projects/1786884258_project_11.jpg,JPG,"40.71 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+177,1786884314_project_12.jpg,uploads/projects/1786884314_project_12.jpg,JPG,"32.37 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+178,1786884374_project_13.jpg,uploads/projects/1786884374_project_13.jpg,JPG,"27.59 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+179,1786884447_project_14.jpg,uploads/projects/1786884447_project_14.jpg,JPG,"30.25 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+180,1786884502_project_15.jpg,uploads/projects/1786884502_project_15.jpg,JPG,"56.13 KB","IN USE","Referenced by admin/login.php",Keep
+181,1786884560_project_16.jpg,uploads/projects/1786884560_project_16.jpg,JPG,"23.78 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+182,1786884614_project_17.jpg,uploads/projects/1786884614_project_17.jpg,JPG,"27.1 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+183,1786884677_project_18.jpg,uploads/projects/1786884677_project_18.jpg,JPG,"35.89 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+184,1786884729_project_19.jpg,uploads/projects/1786884729_project_19.jpg,JPG,"37.09 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+185,1786884780_project_20.jpg,uploads/projects/1786884780_project_20.jpg,JPG,"41.67 KB","POSSIBLY UNUSED","Not referenced in PHP/CSS/JS code; DB offline during scan.",Investigate
+186,.htaccess,uploads/quotes/.htaccess,HTACCESS,"0.1 KB","IN USE","Apache security guard preventing script execution in uploads/.",Keep
+187,harsh.jpeg,uploads/team/harsh.jpeg,JPEG,"132.64 KB","IN USE","Referenced by about.php, admin/team.php, includes/system_repair.php, includes/upload_helper.php",Keep
+188,het.jpg,uploads/team/het.jpg,JPG,"54.08 KB","IN USE","Referenced by about.php, admin/team.php, includes/system_repair.php, includes/upload_helper.php",Keep
+189,member_1790445700_75aaec20.jpg,uploads/team/member_1790445700_75aaec20.jpg,JPG,"62.05 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/profiles/profile_13_1788700676.jpg, uploads/profiles/profile_1_1790445750.jpg, uploads/team/member_1790445703_e0954168.jpg","Cleanup candidate"
+190,member_1790445703_e0954168.jpg,uploads/team/member_1790445703_e0954168.jpg,JPG,"62.05 KB",DUPLICATE,"Not referenced in DB or code; exact SHA-256 duplicate of: uploads/profiles/profile_13_1788700676.jpg, uploads/profiles/profile_1_1790445750.jpg, uploads/team/member_1790445700_75aaec20.jpg","Cleanup candidate"
+191,user_logout.php,user_logout.php,PHP,"0.42 KB","IN USE","Active application route/page; referenced in README.md, includes/header.php, profile.php",Keep

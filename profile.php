@@ -45,56 +45,32 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
             if (!isset($_FILES['profile_picture']) || $_FILES['profile_picture']['error'] !== UPLOAD_ERR_OK) {
                 $error = 'Please select a valid image file to upload.';
             } else {
-                $file = $_FILES['profile_picture'];
-                $allowed_mimes = ['image/jpeg', 'image/png', 'image/webp'];
-                $allowed_extensions = ['jpg', 'jpeg', 'png', 'webp'];
-                $max_size = 5 * 1024 * 1024; // 5MB
-
-                $real_mime = mime_content_type($file['tmp_name']);
-                $extension = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
-
-                if (!in_array($real_mime, $allowed_mimes) || !in_array($extension, $allowed_extensions)) {
-                    $error = 'Invalid image type. Only JPG, PNG, and WEBP files are allowed.';
-                } elseif ($file['size'] > $max_size) {
-                    $error = 'File size exceeds the 5MB limit.';
+                $uploadRes = secure_upload_image($_FILES['profile_picture'], 'profiles', 'profile_' . $user_id . '_');
+                if (!$uploadRes['success']) {
+                    $error = $uploadRes['error'] ?? 'Failed to save avatar image file.';
                 } else {
-                    $upload_dir = 'uploads/profiles/';
-                    if (!is_dir($upload_dir)) {
-                        mkdir($upload_dir, 0755, true);
-                    }
+                    $filename = $uploadRes['filename'];
 
-                    $filename = 'profile_' . $user_id . '_' . time() . '.' . $extension;
-                    $upload_path = $upload_dir . $filename;
-
-                    // Delete old profile picture if exists
+                    // Fetch old profile picture path before updating
                     $sql = "SELECT profile_picture FROM users WHERE id = ?";
                     $stmt = $conn->prepare($sql);
                     $stmt->bind_param("i", $user_id);
                     $stmt->execute();
-                    $result = $stmt->get_result();
-                    $user_data = $result->fetch_assoc();
+                    $user_data = $stmt->get_result()->fetch_assoc();
+                    $old_pic = $user_data['profile_picture'] ?? '';
 
-                    if (!empty($user_data['profile_picture'])) {
-                        if (file_exists('uploads/profiles/' . $user_data['profile_picture'])) {
-                            unlink('uploads/profiles/' . $user_data['profile_picture']);
-                        } elseif (file_exists('uploads/' . $user_data['profile_picture'])) {
-                            unlink('uploads/' . $user_data['profile_picture']);
+                    $sql = "UPDATE users SET profile_picture = ? WHERE id = ?";
+                    $stmt = $conn->prepare($sql);
+                    $stmt->bind_param("si", $filename, $user_id);
+
+                    if ($stmt->execute()) {
+                        if (!empty($old_pic) && $old_pic !== $filename) {
+                            safe_delete_uploaded_image('uploads/profiles/' . basename($old_pic));
                         }
-                    }
-
-                    if (move_uploaded_file($file['tmp_name'], $upload_path)) {
-                        $sql = "UPDATE users SET profile_picture = ? WHERE id = ?";
-                        $stmt = $conn->prepare($sql);
-                        $stmt->bind_param("si", $filename, $user_id);
-
-                        if ($stmt->execute()) {
-                            $success = 'Profile avatar updated successfully!';
-                        } else {
-                            $error = 'Failed to update avatar in database.';
-                            unlink($upload_path);
-                        }
+                        $success = 'Profile avatar updated successfully!';
                     } else {
-                        $error = 'Failed to save avatar image file.';
+                        safe_delete_uploaded_image($uploadRes['filepath']);
+                        $error = 'Failed to update avatar in database.';
                     }
                 }
             }

@@ -56,7 +56,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     } else {
                         // Rollback newly saved file on database failure
                         safe_delete_uploaded_image($new_filepath);
-                        $error = "Database failed to save profile picture: " . $conn->error;
+                        error_log("Database failed to save profile picture: " . $conn->error);
+                        $error = "Database failed to save profile picture. Please try again.";
                     }
                 }
             }

@@ -21,40 +21,23 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $category = sanitize($_POST['category'] ?? 'living_room');
             $featured = isset($_POST['featured']) ? 1 : 0;
 
-            // Handle file upload
-            if (isset($_FILES['image_file']) && $_FILES['image_file']['error'] === UPLOAD_ERR_OK) {
-                $upload_dir = '../uploads/';
-                if (!file_exists($upload_dir)) {
-                    mkdir($upload_dir, 0755, true);
-                }
-
-                $allowed_mimes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
-                $allowed_extensions = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
-                $real_mime = mime_content_type($_FILES['image_file']['tmp_name']);
-                $extension = strtolower(pathinfo($_FILES['image_file']['name'], PATHINFO_EXTENSION));
-
-                if (!in_array($real_mime, $allowed_mimes) || !in_array($extension, $allowed_extensions)) {
-                    $error = "Invalid file type. Only JPG, PNG, WEBP, and GIF images are allowed.";
+            // Handle file upload securely
+            if (isset($_FILES['image_file']) && $_FILES['image_file']['error'] !== UPLOAD_ERR_NO_FILE) {
+                $uploadRes = secure_upload_image($_FILES['image_file'], 'gallery', 'gallery_');
+                if (!$uploadRes['success']) {
+                    $error = $uploadRes['error'] ?? "Invalid image file.";
                 } else {
-                    $file_name = time() . '_' . uniqid() . '.' . $extension;
-                    $file_path = $upload_dir . $file_name;
+                    $image_path = $uploadRes['filepath'];
+                    $project_id = !empty($_POST['project_id']) ? (int)$_POST['project_id'] : null;
+                    $sql = "INSERT INTO gallery_images (title, image_path, category, featured, project_id) VALUES (?, ?, ?, ?, ?)";
+                    $stmt = $conn->prepare($sql);
+                    $stmt->bind_param("sssii", $title, $image_path, $category, $featured, $project_id);
 
-                    if (move_uploaded_file($_FILES['image_file']['tmp_name'], $file_path)) {
-                        $image_path = 'uploads/' . $file_name;
-
-                        $project_id = !empty($_POST['project_id']) ? (int)$_POST['project_id'] : null;
-                        $sql = "INSERT INTO gallery_images (title, image_path, category, featured, project_id) VALUES (?, ?, ?, ?, ?)";
-                        $stmt = $conn->prepare($sql);
-                        $stmt->bind_param("sssii", $title, $image_path, $category, $featured, $project_id);
-
-                        if ($stmt->execute()) {
-                            $success = "New visual added to gallery successfully!";
-                        } else {
-                            $error = "Database error adding visual.";
-                            @unlink($file_path);
-                        }
+                    if ($stmt->execute()) {
+                        $success = "New visual added to gallery successfully!";
                     } else {
-                        $error = "Error saving uploaded file.";
+                        $error = "Database error adding visual.";
+                        safe_delete_uploaded_image($image_path);
                     }
                 }
             } else {
@@ -70,24 +53,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $featured = isset($_POST['featured']) ? 1 : 0;
 
             $new_image = null;
-            if (isset($_FILES['image_file']) && $_FILES['image_file']['error'] === UPLOAD_ERR_OK) {
-                $upload_dir = '../uploads/';
-                if (!file_exists($upload_dir)) {
-                    mkdir($upload_dir, 0755, true);
-                }
-
-                $allowed_mimes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
-                $allowed_extensions = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
-                $real_mime = mime_content_type($_FILES['image_file']['tmp_name']);
-                $extension = strtolower(pathinfo($_FILES['image_file']['name'], PATHINFO_EXTENSION));
-
-                if (in_array($real_mime, $allowed_mimes) && in_array($extension, $allowed_extensions)) {
-                    $file_name = time() . '_' . uniqid() . '.' . $extension;
-                    $file_path = $upload_dir . $file_name;
-
-                    if (move_uploaded_file($_FILES['image_file']['tmp_name'], $file_path)) {
-                        $new_image = 'uploads/' . $file_name;
-                    }
+            if (isset($_FILES['image_file']) && $_FILES['image_file']['error'] !== UPLOAD_ERR_NO_FILE) {
+                $uploadRes = secure_upload_image($_FILES['image_file'], 'gallery', 'gallery_');
+                if ($uploadRes['success']) {
+                    $new_image = $uploadRes['filepath'];
+                } else {
+                    $error = $uploadRes['error'] ?? "Invalid image file.";
                 }
             }
 
@@ -98,8 +69,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 $imgStmt->execute();
                 $res = $imgStmt->get_result();
                 if ($row = $res->fetch_assoc()) {
-                    if (!empty($row['image_path']) && file_exists('../' . $row['image_path'])) {
-                        @unlink('../' . $row['image_path']);
+                    if (!empty($row['image_path'])) {
+                        safe_delete_uploaded_image($row['image_path']);
                     }
                 }
 

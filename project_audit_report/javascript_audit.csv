@@ -1,0 +1,42 @@
+"JS File","Function / Library",Status,"Referenced / Called In"
+js/script.js,showLightboxImage(),"INTERNAL / CHECK",js/script.js
+js/script.js,closeLightbox(),"IN USE","gallery.php; js/script.js"
+js/script.js,updateStep(),"INTERNAL / CHECK",js/script.js
+js/script.js,validateCurrentStep(),"INTERNAL / CHECK",js/script.js
+js/script.js,populateReviewSummary(),"INTERNAL / CHECK",js/script.js
+js/script.js,escapeHtml(),"IN USE","admin/announcements.php; js/script.js"
+js/spatial-3d.js,initCustomCursor(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,renderCursor(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initHero3D(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,animate(),"IN USE","forgot_password.php; js/spatial-3d.js; js/vendor/three.min.js; reset_password.php"
+js/spatial-3d.js,initAbout3D(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,renderAbout(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initCardTilt(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initCategoryFiltering(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initTestimonialCarousel(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,showSlide(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initQuoteWizard(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,updateStepUI(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,activateCard(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,getBudgetDisplayLabel(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,updateStage4Preferences(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,validateDimension(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,formatAreaDisplay(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,formatAreaNumber(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,updateCarpetAreaStatus(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,recalculateAllRooms(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,attachRoomListeners(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,addNewRoom(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,getActiveTypology(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,resolveGroupBadge(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,updateRecommendations(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,syncCapabilitySelections(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,refreshCapabilities(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,toggleCard(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initReadingProgressBar(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initNavigation(),"INTERNAL / CHECK",js/spatial-3d.js
+js/spatial-3d.js,initCounters(),"INTERNAL / CHECK",js/spatial-3d.js
+js/vendor/ScrollTrigger.min.js,"(Vendor Library)","IN USE","README.md; includes/header.php"
+js/vendor/chart.umd.min.js,"(Vendor Library)","IN USE","README.md; admin/dashboard.php"
+js/vendor/gsap.min.js,"(Vendor Library)","IN USE","README.md; admin/consultations.php; admin/contact_inquiries.php; admin/gallery.php; admin/leads.php; admin/projects.php; admin/quote_details.php; admin/quotes.php; admin/services.php; admin/settings.php; admin/team.php; admin/testimonials.php; admin/users.php; includes/header.php"
+js/vendor/three.min.js,"(Vendor Library)","IN USE","README.md; admin/consultations.php; admin/contact_inquiries.php; admin/gallery.php; admin/leads.php; admin/login.php; admin/projects.php; admin/quote_details.php; admin/quotes.php; admin/services.php; admin/settings.php; admin/team.php; admin/testimonials.php; admin/users.php; forgot_password.php; includes/header.php; login.php; register.php; reset_password.php"

@@ -38,9 +38,6 @@ include 'includes/header.php';
         <div class="spatial-hero-scrim"></div>
         <div class="spatial-hero-content" style="padding: 1rem;">
             <div class="spatial-hero-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                </svg>
                 <span>Bespoke Design Spectrum</span>
             </div>
             <h1 class="spatial-hero-title" style="font-size: clamp(2.4rem, 5vw, 4rem); margin-bottom: 1rem; color: #0f172a;">
@@ -53,7 +50,7 @@ include 'includes/header.php';
     </section>
 
     <!-- Filter & Live Search Toolbar -->
-    <section style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; padding: 1.25rem 0; position: sticky; top: 80px; z-index: 90; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);">
+    <section class="spatial-sticky-toolbar">
         <div class="container">
             <div style="display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; justify-content: space-between;">
                 
@@ -101,15 +98,7 @@ include 'includes/header.php';
                         <span class="spatial-service-number"><?php echo $numStr; ?></span>
 
                         <div class="spatial-service-icon-box">
-                            <?php if (!empty($srv['icon']) && strpos($srv['icon'], '?') === false && mb_strlen($srv['icon']) <= 4): ?>
-                                <span><?php echo $srv['icon']; ?></span>
-                            <?php else: ?>
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-                                    <polyline points="2 17 12 22 22 17"></polyline>
-                                    <polyline points="2 12 12 17 22 12"></polyline>
-                                </svg>
-                            <?php endif; ?>
+                            <?php echo getServiceLineIcon($srv['category'] ?? '', $srv['slug'] ?? '', 22); ?>
                         </div>
 
                         <div style="font-size: 0.75rem; color: var(--color-bronze-light); text-transform: uppercase; font-weight: 700; letter-spacing: 0.12em; margin-bottom: 0.4rem;">

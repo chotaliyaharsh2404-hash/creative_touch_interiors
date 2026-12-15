@@ -29,27 +29,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $status = sanitize($_POST['status'] ?? 'completed');
             $featured = isset($_POST['featured']) ? 1 : 0;
             
-            // Handle image upload
+            // Handle image upload securely
             $image = null;
-            if (isset($_FILES['image']) && $_FILES['image']['error'] == UPLOAD_ERR_OK) {
-                $targetDir = "../uploads/projects/";
-                if (!file_exists($targetDir)) {
-                    mkdir($targetDir, 0755, true);
-                }
-                
-                $allowedTypes = ['image/jpeg', 'image/png', 'image/gif', 'image/webp'];
-                $allowedExtensions = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
-                $realMime = mime_content_type($_FILES['image']['tmp_name']);
-                $extension = strtolower(pathinfo($_FILES['image']['name'], PATHINFO_EXTENSION));
-                
-                if (in_array($realMime, $allowedTypes) && in_array($extension, $allowedExtensions)) {
-                    $fileName = time() . '_' . uniqid() . '.' . $extension;
-                    $targetFilePath = $targetDir . $fileName;
-                    if (move_uploaded_file($_FILES['image']['tmp_name'], $targetFilePath)) {
-                        $image = 'uploads/projects/' . $fileName;
-                    }
+            if (isset($_FILES['image']) && $_FILES['image']['error'] !== UPLOAD_ERR_NO_FILE) {
+                $uploadRes = secure_upload_image($_FILES['image'], 'projects', 'project_');
+                if ($uploadRes['success']) {
+                    $image = $uploadRes['filepath'];
                 } else {
-                    $error = "Invalid file type. Only JPG, PNG, GIF, and WEBP images are allowed.";
+                    $error = $uploadRes['error'] ?? "Invalid image file.";
                 }
             }
 
@@ -83,23 +70,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
             // Check if new image uploaded
             $new_image = null;
-            if (isset($_FILES['image']) && $_FILES['image']['error'] == UPLOAD_ERR_OK) {
-                $targetDir = "../uploads/projects/";
-                if (!file_exists($targetDir)) {
-                    mkdir($targetDir, 0755, true);
-                }
-                
-                $allowedTypes = ['image/jpeg', 'image/png', 'image/gif', 'image/webp'];
-                $allowedExtensions = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
-                $realMime = mime_content_type($_FILES['image']['tmp_name']);
-                $extension = strtolower(pathinfo($_FILES['image']['name'], PATHINFO_EXTENSION));
-                
-                if (in_array($realMime, $allowedTypes) && in_array($extension, $allowedExtensions)) {
-                    $fileName = time() . '_' . uniqid() . '.' . $extension;
-                    $targetFilePath = $targetDir . $fileName;
-                    if (move_uploaded_file($_FILES['image']['tmp_name'], $targetFilePath)) {
-                        $new_image = 'uploads/projects/' . $fileName;
-                    }
+            if (isset($_FILES['image']) && $_FILES['image']['error'] !== UPLOAD_ERR_NO_FILE) {
+                $uploadRes = secure_upload_image($_FILES['image'], 'projects', 'project_');
+                if ($uploadRes['success']) {
+                    $new_image = $uploadRes['filepath'];
+                } else {
+                    $error = $uploadRes['error'] ?? "Invalid image file.";
                 }
             }
 
@@ -110,8 +86,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 $oldImgStmt->execute();
                 $oldRes = $oldImgStmt->get_result();
                 if ($oldRow = $oldRes->fetch_assoc()) {
-                    if (!empty($oldRow['image']) && file_exists('../' . $oldRow['image'])) {
-                        @unlink('../' . $oldRow['image']);
+                    if (!empty($oldRow['image'])) {
+                        safe_delete_uploaded_image($oldRow['image']);
                     }
                 }
 

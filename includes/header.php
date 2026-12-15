@@ -18,7 +18,7 @@ $header_active_ann_count = count($header_latest_announcements);
     <!-- Google Fonts Preconnect & Optimized Font Loading -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Core & 3D Spatial Stylesheets -->
     <link rel="stylesheet" href="css/style.css?v=<?php echo file_exists(__DIR__ . '/../css/style.css') ? filemtime(__DIR__ . '/../css/style.css') : time(); ?>">
@@ -46,7 +46,7 @@ $header_active_ann_count = count($header_latest_announcements);
                     <?php echo strtoupper(htmlspecialchars($announcement_bar_item['type'])); ?>
                 </span>
                 <span class="cti-ann-title">
-                    <?php echo htmlspecialchars($announcement_bar_item['title']); ?>
+                    <?php echo htmlspecialchars(stripLeadingEmojis($announcement_bar_item['title'])); ?>
                 </span>
                 <?php if (!empty($announcement_bar_item['expires_at'])): ?>
                     <span class="cti-ann-validity">
@@ -117,7 +117,7 @@ $header_active_ann_count = count($header_latest_announcements);
                                                 <span class="spatial-ann-date">Valid until <?php echo date('d M', strtotime($ann['expires_at'])); ?></span>
                                             <?php endif; ?>
                                         </div>
-                                        <div class="spatial-ann-dd-item-title"><?php echo htmlspecialchars($ann['title']); ?></div>
+                                        <div class="spatial-ann-dd-item-title"><?php echo htmlspecialchars(stripLeadingEmojis($ann['title'])); ?></div>
                                         <div class="spatial-ann-dd-item-excerpt"><?php echo htmlspecialchars(mb_strimwidth(strip_tags($ann['message']), 0, 75, '...')); ?></div>
                                         <span class="spatial-ann-view-link">View &rarr;</span>
                                     </a>

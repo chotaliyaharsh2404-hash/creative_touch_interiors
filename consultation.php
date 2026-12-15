@@ -233,32 +233,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $attachment_name = null;
 
         if (empty($error) && isset($_FILES['attachment']) && $_FILES['attachment']['error'] === UPLOAD_ERR_OK) {
-            $file = $_FILES['attachment'];
-            $allowed_mimes = ['image/jpeg', 'image/png', 'image/webp', 'application/pdf'];
-            $allowed_exts = ['jpg', 'jpeg', 'png', 'webp', 'pdf'];
-            $max_size = 10 * 1024 * 1024; // 10MB
-
-            $real_mime = mime_content_type($file['tmp_name']);
-            $ext = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
-
-            if (!in_array($real_mime, $allowed_mimes) || !in_array($ext, $allowed_exts)) {
-                $error = "Invalid attachment format. Only JPG, PNG, WEBP images and PDF files are allowed.";
-            } elseif ($file['size'] > $max_size) {
-                $error = "Attachment size exceeds the maximum 10MB limit.";
+            $uploadRes = secure_upload_quote_attachment($_FILES['attachment']);
+            if ($uploadRes['success']) {
+                $attachment_path = $uploadRes['filepath'];
+                $attachment_name = sanitize($_FILES['attachment']['name']);
             } else {
-                $upload_dir = 'uploads/quotes/';
-                if (!is_dir($upload_dir)) {
-                    @mkdir($upload_dir, 0755, true);
-                }
-                $safe_filename = 'quote_doc_' . time() . '_' . bin2hex(random_bytes(6)) . '.' . $ext;
-                $target_path = $upload_dir . $safe_filename;
-
-                if (move_uploaded_file($file['tmp_name'], $target_path)) {
-                    $attachment_path = $target_path;
-                    $attachment_name = sanitize($file['name']);
-                } else {
-                    $error = "Failed to save uploaded attachment file.";
-                }
+                $error = $uploadRes['error'] ?? "Failed to save uploaded attachment file.";
             }
         }
 
@@ -618,20 +598,20 @@ include 'includes/header.php';
                             <div class="spatial-choice-grid" style="margin-bottom: 2rem;">
                                 <div class="spatial-choice-card <?php echo ($selected_proj_type === 'Residential') ? 'selected' : ''; ?>" data-choice-group="proj_type" data-typology="residential">
                                     <input type="radio" name="project_type" value="Residential" data-typology="residential" <?php echo ($selected_proj_type === 'Residential') ? 'checked' : ''; ?> style="display:none;">
-                                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🏠</div>
-                                    <h4 style="color:#0f172a; margin-bottom:0.25rem; font-weight: 700;">Residential Estate</h4>
+                                    <div style="color: #0057FF; margin-bottom: 0.65rem; display: flex; justify-content: center;"><?php echo getUiLineIcon('home', 28); ?></div>
+                                    <h4 style="color:#0f172a; margin-bottom:0.25rem; font-weight: 600;">Residential Estate</h4>
                                     <p style="font-size:0.8rem; color:#64748b;">Private villas, bungalows &amp; apartments</p>
                                 </div>
                                 <div class="spatial-choice-card <?php echo ($selected_proj_type === 'Commercial') ? 'selected' : ''; ?>" data-choice-group="proj_type" data-typology="commercial">
                                     <input type="radio" name="project_type" value="Commercial" data-typology="commercial" <?php echo ($selected_proj_type === 'Commercial') ? 'checked' : ''; ?> style="display:none;">
-                                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🏢</div>
-                                    <h4 style="color:#0f172a; margin-bottom:0.25rem; font-weight: 700;">Commercial / Retail</h4>
+                                    <div style="color: #0057FF; margin-bottom: 0.65rem; display: flex; justify-content: center;"><?php echo getUiLineIcon('retail', 28); ?></div>
+                                    <h4 style="color:#0f172a; margin-bottom:0.25rem; font-weight: 600;">Commercial / Retail</h4>
                                     <p style="font-size:0.8rem; color:#64748b;">Boutiques, cafes &amp; hospitality</p>
                                 </div>
                                 <div class="spatial-choice-card <?php echo ($selected_proj_type === 'Office') ? 'selected' : ''; ?>" data-choice-group="proj_type" data-typology="executive">
                                     <input type="radio" name="project_type" value="Office" data-typology="executive" <?php echo ($selected_proj_type === 'Office') ? 'checked' : ''; ?> style="display:none;">
-                                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">💼</div>
-                                    <h4 style="color:#0f172a; margin-bottom:0.25rem; font-weight: 700;">Executive Office</h4>
+                                    <div style="color: #0057FF; margin-bottom: 0.65rem; display: flex; justify-content: center;"><?php echo getUiLineIcon('office', 28); ?></div>
+                                    <h4 style="color:#0f172a; margin-bottom:0.25rem; font-weight: 600;">Executive Office</h4>
                                     <p style="font-size:0.8rem; color:#64748b;">Corporate suites &amp; co-working hubs</p>
                                 </div>
                             </div>
@@ -1075,7 +1055,7 @@ include 'includes/header.php';
                                             <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.35rem;">
                                                 <div class="capability-title"><?php echo htmlspecialchars($srvTitle); ?></div>
                                                 <span class="capability-rec-badge" id="rec_badge_<?php echo $srvId; ?>" style="display: none;">
-                                                    ⭐ Recommended
+                                                    Recommended
                                                 </span>
                                             </div>
                                             <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.45rem;">

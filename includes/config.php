@@ -10,7 +10,8 @@ $conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
 // Check connection
 if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
+    error_log("Database connection failed: " . $conn->connect_error);
+    die("Service temporarily unavailable. Please try again shortly.");
 }
 
 // Set charset to utf8mb4
@@ -41,13 +42,9 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-// Helper function to sanitize input
+// Helper function to sanitize input (trimming only; SQL safety is handled by Prepared Statements and HTML safety by htmlspecialchars on output)
 function sanitize($data) {
-    global $conn;
-    $data = trim($data);
-    $data = stripslashes($data);
-    $data = htmlspecialchars($data);
-    return $conn->real_escape_string($data);
+    return trim((string)$data);
 }
 
 // Helper function to check if regular user is logged in
@@ -418,7 +415,20 @@ if (!function_exists('generateQuoteNumber')) {
         if ($res && $row = $res->fetch_assoc()) {
             $nextId = (int)$row['id'] + 1;
         }
-        return $prefix . str_pad($nextId, 4, '0', STR_PAD_LEFT);
+        $chkStmt = $conn->prepare("SELECT id FROM quote_requests WHERE quote_number = ? LIMIT 1");
+        for ($attempt = 0; $attempt < 10; $attempt++) {
+            $candidate = $prefix . str_pad($nextId + $attempt, 4, '0', STR_PAD_LEFT);
+            if ($chkStmt) {
+                $chkStmt->bind_param("s", $candidate);
+                $chkStmt->execute();
+                if ($chkStmt->get_result()->num_rows === 0) {
+                    return $candidate;
+                }
+            } else {
+                return $candidate;
+            }
+        }
+        return $prefix . strtoupper(bin2hex(random_bytes(3)));
     }
 }
 
@@ -665,4 +675,68 @@ require_once __DIR__ . '/quote_engine.php';
 
 // Require secure file upload helper
 require_once __DIR__ . '/upload_helper.php';
+
+// ============================================================================
+// Unified UI Line Icon & Display Helpers (Non-DB Render Layer)
+// ============================================================================
+if (!function_exists('stripLeadingEmojis')) {
+    function stripLeadingEmojis($text) {
+        $text = (string)$text;
+        $cleaned = preg_replace('/^[\s\x{1F300}-\x{1FAFF}\x{2600}-\x{27BF}\x{FE00}-\x{FE0F}\x{200D}]+/u', '', $text);
+        return trim($cleaned !== '' ? $cleaned : $text);
+    }
+}
+
+if (!function_exists('getUiLineIcon')) {
+    function getUiLineIcon($name, $size = 18) {
+        $s = max(12, min(48, (int)$size));
+        $base = 'width="' . $s . '" height="' . $s . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+        switch ($name) {
+            case 'home':
+                return "<svg {$base}><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><polyline points=\"9 22 9 12 15 12 15 22\"></polyline></svg>";
+            case 'office':
+            case 'building':
+                return "<svg {$base}><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"></rect><line x1=\"9\" y1=\"6\" x2=\"9\" y2=\"6.01\"></line><line x1=\"15\" y1=\"6\" x2=\"15\" y2=\"6.01\"></line><line x1=\"9\" y1=\"10\" x2=\"9\" y2=\"10.01\"></line><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"10.01\"></line><line x1=\"9\" y1=\"14\" x2=\"9\" y2=\"14.01\"></line><line x1=\"15\" y1=\"14\" x2=\"15\" y2=\"14.01\"></line><path d=\"M9 22v-4h6v4\"></path></svg>";
+            case 'kitchen':
+                return "<svg {$base}><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"></rect><line x1=\"3\" y1=\"12\" x2=\"21\" y2=\"12\"></line><line x1=\"12\" y1=\"12\" x2=\"12\" y2=\"21\"></line><circle cx=\"7.5\" cy=\"7.5\" r=\"1\"></circle><circle cx=\"16.5\" cy=\"7.5\" r=\"1\"></circle></svg>";
+            case 'bedroom':
+                return "<svg {$base}><path d=\"M2 4v16\"></path><path d=\"M2 8h18a2 2 0 0 1 2 2v10\"></path><path d=\"M2 17h20\"></path><path d=\"M6 8v9\"></path></svg>";
+            case 'living':
+                return "<svg {$base}><path d=\"M4 11V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5\"></path><path d=\"M2 11h20v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6z\"></path><line x1=\"6\" y1=\"19\" x2=\"6\" y2=\"21\"></line><line x1=\"18\" y1=\"19\" x2=\"18\" y2=\"21\"></line></svg>";
+            case 'retail':
+                return "<svg {$base}><path d=\"M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z\"></path><line x1=\"3\" y1=\"6\" x2=\"21\" y2=\"6\"></line><path d=\"M16 10a4 4 0 0 1-8 0\"></path></svg>";
+            case 'ruler':
+                return "<svg {$base}><path d=\"M21.3 15.3l-7.6-7.6a1 1 0 0 0-1.4 0l-7.6 7.6a1 1 0 0 0 0 1.4l7.6 7.6a1 1 0 0 0 1.4 0l7.6-7.6a1 1 0 0 0 0-1.4z\"></path><line x1=\"14.5\" y1=\"10.5\" x2=\"16.5\" y2=\"8.5\"></line><line x1=\"11.5\" y1=\"13.5\" x2=\"13.5\" y2=\"11.5\"></line><line x1=\"8.5\" y1=\"16.5\" x2=\"10.5\" y2=\"14.5\"></line></svg>";
+            case 'bulb':
+            case 'info':
+                return "<svg {$base}><path d=\"M9 18h6\"></path><path d=\"M10 22h4\"></path><path d=\"M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14\"></path></svg>";
+            case 'star':
+                return "<svg {$base}><polygon points=\"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2\"></polygon></svg>";
+            case 'tag':
+            case 'promotion':
+                return "<svg {$base}><path d=\"M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"></path><line x1=\"7\" y1=\"7\" x2=\"7.01\" y2=\"7\"></line></svg>";
+            case 'megaphone':
+            case 'update':
+                return '<svg ' . $base . '><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>';
+            case 'design':
+            case 'layers':
+            default:
+                return "<svg {$base}><polygon points=\"12 2 2 7 12 12 22 7 12 2\"></polygon><polyline points=\"2 17 12 22 22 17\"></polyline><polyline points=\"2 12 12 17 22 12\"></polyline></svg>";
+        }
+    }
+}
+
+if (!function_exists('getServiceLineIcon')) {
+    function getServiceLineIcon($category, $slug = '', $size = 22) {
+        $haystack = strtolower((string)$category . ' ' . (string)$slug);
+        if (strpos($haystack, 'kitchen') !== false) return getUiLineIcon('kitchen', $size);
+        if (strpos($haystack, 'bedroom') !== false || strpos($haystack, 'kids') !== false) return getUiLineIcon('bedroom', $size);
+        if (strpos($haystack, 'living') !== false) return getUiLineIcon('living', $size);
+        if (strpos($haystack, 'retail') !== false || strpos($haystack, 'boutique') !== false || strpos($haystack, 'showroom') !== false || strpos($haystack, 'jewellery') !== false) return getUiLineIcon('retail', $size);
+        if (strpos($haystack, 'office') !== false || strpos($haystack, 'workspace') !== false || strpos($haystack, 'conference') !== false || strpos($haystack, 'reception') !== false) return getUiLineIcon('office', $size);
+        if (strpos($haystack, '3d') !== false || strpos($haystack, 'visual') !== false || strpos($haystack, 'optimization') !== false) return getUiLineIcon('layers', $size);
+        if (strpos($haystack, 'home') !== false || strpos($haystack, 'villa') !== false || strpos($haystack, 'apartment') !== false || strpos($haystack, 'residential') !== false) return getUiLineIcon('home', $size);
+        return getUiLineIcon('layers', $size);
+    }
+}
 ?>

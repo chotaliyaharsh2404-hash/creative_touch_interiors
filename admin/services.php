@@ -37,7 +37,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 if ($stmt->execute()) {
                     $success = "New service added successfully!";
                 } else {
-                    $error = "Failed to add service: " . $conn->error;
+                    error_log("Failed to add service: " . $conn->error);
+                    $error = "Failed to add service. Please try again.";
                 }
             }
         }
@@ -470,8 +471,8 @@ if ($services_res) {
                                         
                                         <!-- Icon Badge -->
                                         <td style="padding: 1rem;">
-                                            <div class="icon-badge">
-                                                <?php echo htmlspecialchars($service['icon'] ?? '🏠'); ?>
+                                            <div class="icon-badge" style="color: #0057FF;">
+                                                <?php echo getServiceLineIcon($service['category'] ?? '', $service['slug'] ?? '', 20); ?>
                                             </div>
                                         </td>
 

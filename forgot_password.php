@@ -588,30 +588,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         Reset Link Dispatched
                     </h3>
                     <p style="font-size: 0.875rem; color: #475569; line-height: 1.5; margin-bottom: 1rem;">
-                        A secure password reset link has been dispatched to:<br>
-                        <strong style="color: #0057FF;"><?php echo htmlspecialchars($sent_email); ?></strong>
+                        If an account is registered for <strong style="color: #0057FF;"><?php echo htmlspecialchars($sent_email); ?></strong>, a password reset link has been sent to your email address.
                     </p>
                     <p style="font-size: 0.8rem; color: #64748b; margin-bottom: 1.25rem;">
-                        The recovery link will remain active for <strong>60 minutes</strong>.
+                        The recovery link will remain active for <strong>60 minutes</strong>. Please check your inbox and spam folder.
                     </p>
 
-                    <!-- DIRECT QUICK-ACTION & DEMO LINK (Guarantees seamless testing on localhost / XAMPP) -->
-                    <div class="dev-preview-card">
-                        <h4>
-                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                            Instant Reset Link (Localhost / Testing)
-                        </h4>
-                        <p style="font-size: 0.775rem; color: #64748b; margin: 0 0 0.5rem 0;">
-                            In this environment, you can proceed directly or copy your token URL:
-                        </p>
-                        <div class="dev-link-field">
-                            <input type="text" id="devResetLinkInput" value="<?php echo htmlspecialchars($reset_link); ?>" readonly>
-                            <button type="button" class="dev-copy-btn" onclick="copyResetLink(this)">Copy</button>
-                        </div>
-                    </div>
-
-                    <a href="<?php echo htmlspecialchars($reset_link); ?>" class="auth-submit-btn" style="text-decoration: none; margin-top: 1.25rem;">
-                        Proceed to Set New Password &rarr;
+                    <a href="login.php" class="auth-submit-btn" style="text-decoration: none; margin-top: 0.5rem;">
+                        Return to Client Login &rarr;
                     </a>
 
                     <div style="margin-top: 1.25rem;">

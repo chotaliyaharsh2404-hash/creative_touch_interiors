@@ -38,9 +38,6 @@ include 'includes/header.php';
         <div class="spatial-hero-scrim"></div>
         <div class="spatial-hero-content" style="padding: 1rem;">
             <div class="spatial-hero-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                </svg>
                 <span>Visual Inspiration Lookbook</span>
             </div>
             <h1 class="spatial-hero-title" style="font-size: clamp(2.4rem, 5vw, 4rem); margin-bottom: 1rem; color: #0f172a;">
@@ -53,7 +50,7 @@ include 'includes/header.php';
     </section>
 
     <!-- Filters & Search Toolbar -->
-    <section style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; padding: 1.25rem 0; position: sticky; top: 80px; z-index: 90; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);">
+    <section class="spatial-sticky-toolbar">
         <div class="container">
             <div style="display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; justify-content: space-between;">
                 
@@ -94,7 +91,7 @@ include 'includes/header.php';
                 Presenting <strong id="visibleImagesCount" style="color: #0f172a;"><?php echo count($images); ?></strong> curated perspectives
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem;" id="galleryGrid">
+            <div class="gallery-grid" id="galleryGrid">
                 <?php if (!empty($images)): ?>
                     <?php foreach ($images as $index => $img): 
                         $cat_clean = strtolower($img['category'] ?? 'all');

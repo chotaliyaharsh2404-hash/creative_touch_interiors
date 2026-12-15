@@ -473,13 +473,13 @@ $page_title = 'Announcement & Promotion Management — Executive Suite';
                                                 <?php if (!empty($row['cover_image'])): ?>
                                                     <img src="../<?php echo htmlspecialchars($row['cover_image']); ?>" alt="Cover" style="width: 44px; height: 44px; border-radius: 8px; object-fit: cover; border: 1px solid #e2e8f0; flex-shrink: 0;">
                                                 <?php else: ?>
-                                                    <div style="width: 44px; height: 44px; border-radius: 8px; background: rgba(0,87,255,0.08); color: #0057FF; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; flex-shrink: 0; border: 1px solid rgba(0,87,255,0.15);">
-                                                        <?php echo $row['type'] === 'promotion' ? '🎉' : ($row['type'] === 'update' ? '📢' : '✨'); ?>
+                                                    <div style="width: 44px; height: 44px; border-radius: 8px; background: rgba(0,87,255,0.08); color: #0057FF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(0,87,255,0.15);">
+                                                        <?php echo $row['type'] === 'promotion' ? getUiLineIcon('tag', 18) : ($row['type'] === 'update' ? getUiLineIcon('megaphone', 18) : getUiLineIcon('layers', 18)); ?>
                                                     </div>
                                                 <?php endif; ?>
                                                 <div>
                                                     <div style="font-weight: 700; color: #0f172a; line-height: 1.35; margin-bottom: 0.2rem;">
-                                                        <?php echo htmlspecialchars($row['title']); ?>
+                                                        <?php echo htmlspecialchars(stripLeadingEmojis($row['title'])); ?>
                                                     </div>
                                                     <div style="font-size: 0.78rem; color: #64748b;">
                                                         Priority: <strong style="text-transform: capitalize; color: <?php echo $row['priority'] === 'urgent' ? '#dc2626' : ($row['priority'] === 'important' ? '#0057FF' : '#475569'); ?>;"><?php echo htmlspecialchars($row['priority']); ?></strong>

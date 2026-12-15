@@ -1,0 +1,9 @@
+"Serial Number","File Name","Full Path",Extension,"File Size",Status,Evidence,Recommendation
+110,audit_rates.php,scratch/audit_rates.php,PHP,"0.72 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+111,audit_schema.php,scratch/audit_schema.php,PHP,"0.31 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+112,count_quotes.php,scratch/count_quotes.php,PHP,"0.15 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+113,test_base_spatial_rate_500.php,scratch/test_base_spatial_rate_500.php,PHP,"13.05 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+114,test_budget_aware_system.php,scratch/test_budget_aware_system.php,PHP,"13.29 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+115,test_design_multiplier_system.php,scratch/test_design_multiplier_system.php,PHP,"14.83 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+116,test_e2e_quote_submissions.php,scratch/test_e2e_quote_submissions.php,PHP,"6.93 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"
+117,test_historical_preservation.php,scratch/test_historical_preservation.php,PHP,"2.09 KB",TEMPORARY,"Located in scratch/ development & testing folder.","Cleanup candidate (after verifying no longer needed for QA)"

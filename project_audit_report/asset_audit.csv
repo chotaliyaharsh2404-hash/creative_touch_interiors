@@ -1,0 +1,72 @@
+"Asset Path",Extension,"File Size",Status,"Database References","Code References","Exact SHA-256 Duplicate Of",SHA-256
+uploads/.htaccess,HTACCESS,"0.56 KB","IN USE",None,"CHANGELOG.md; docs/RELEASE_NOTES.md; includes/quote_db_setup.php; includes/system_repair.php; includes/upload_helper.php",No,6cce60277bf9cc3dfd446cb7a5183eb157c18205f660671477c6452672b99f29
+uploads/1786885208_gallery_01.jpg,JPG,"40.95 KB","IN USE",None,includes/upload_helper.php,uploads/1787676496_1786885208_gallery_01.jpg,2c84ab05f695b5dbec832366b321db35fba858be77f2a01961c768e87f5eb0b9
+uploads/1786886853_gallery_02.jpg,JPG,"33.89 KB","IN USE",None,includes/upload_helper.php,No,4ea75f5b9f7874d5000b779a8a7e513cd4180df6c71a82cfbab72bebe3ff0719
+uploads/1786887080_gallery_03.jpg,JPG,"29.95 KB","IN USE",None,includes/upload_helper.php,No,25d50e8a48349a35b71f578c1399ccb18a4f8996ad6bb839a765764737f1c0e4
+uploads/1786887116_gallery_04.jpg,JPG,"43.75 KB","IN USE",None,includes/upload_helper.php,No,3f6cfea6036243f52a9e5e784f35ee61ce25e5269b8084df950bbe2d68b5a404
+uploads/1786887131_gallery_05.jpg,JPG,"46.14 KB","IN USE",None,includes/upload_helper.php,No,c442cea41aaafc39eea0a80862598fa956d94801ffac2b6c5af0bcba0e344433
+uploads/1786887149_gallery_06.jpg,JPG,"23.96 KB","IN USE",None,"includes/system_repair.php; includes/upload_helper.php",No,52f041c835e3d65ed6a769798cc67ea8e86cb9349864b149c6de19cc313ecbb1
+uploads/1786887168_gallery_07.jpg,JPG,"32.48 KB","IN USE",None,includes/upload_helper.php,No,69cdabcf2888f00af82af07a3d08c8a215f5b05df7d37061cfc295114f8733a2
+uploads/1786887188_gallery_08.jpg,JPG,"40.56 KB","IN USE",None,includes/upload_helper.php,No,fa3c0e5cb334d11a6a5b6596b1f78724c42d3b663700d34ac8af3e5ff791db1a
+uploads/1786887225_gallery_09.jpg,JPG,"35.06 KB","IN USE",None,includes/upload_helper.php,No,9113e741195c670982d03666b2532bb8d8a02d0af602b3946647ca02cde57fab
+uploads/1786887248_gallery_10.jpg,JPG,"44.73 KB","IN USE",None,includes/upload_helper.php,No,5c54169f12402917fd13d9d8a7e414bda0cd131f58422012d4fbd34d2d15cc9a
+uploads/1786887286_gallery_11.jpg,JPG,"45.07 KB","IN USE",None,"includes/system_repair.php; includes/upload_helper.php",No,931e1f7a7be78ec9f9686771e863db0ceaba394272ae849ee75e4c59dd7356fa
+uploads/1786887299_gallery_12.jpg,JPG,"28.4 KB","IN USE",None,includes/upload_helper.php,No,ff60e6a84f6a5c780616b8e75c1694a08cd8376379d3efda42540a9806418f6e
+uploads/1786887318_gallery_13.jpg,JPG,"31.14 KB","IN USE",None,includes/upload_helper.php,No,3d5358de75530e2ea748370fa881036f025c944c306924ed510d6f5241bc9c32
+uploads/1786887332_gallery_14.jpg,JPG,"25.22 KB","IN USE",None,includes/upload_helper.php,No,4b28c3deee9ca81e306d5c1403a061db99638a49566cb673ec0b069a3ac9d6b1
+uploads/1786887347_gallery_15.jpg,JPG,"27.47 KB","IN USE",None,includes/upload_helper.php,No,294804b19ae46a628d5e9cb8aa355b0166aee57b1abbe1942bc37ee35bc2bc15
+uploads/1786887368_gallery_16.jpg,JPG,"26.03 KB","IN USE",None,includes/upload_helper.php,No,999a65f8ef349b41e5f086d6a2d5b74441f84bc30fe00cf276fd6d352f287911
+uploads/1786887381_gallery_17.jpg,JPG,"25.9 KB","IN USE",None,includes/upload_helper.php,No,bde7856f79c4a03b8803270224c60d1a569634a2f29dc0921da14e0d7f32a0cd
+uploads/1786887396_gallery_18.jpg,JPG,"26.03 KB","IN USE",None,includes/upload_helper.php,No,c722762a56b6e94c6dcc37851c93ef6bdb257f0c87574f3028b2c38d440acaec
+uploads/1786887412_gallery_19.jpg,JPG,"25.22 KB","IN USE",None,includes/upload_helper.php,No,a64a473c3850dcf19acf2f6a69d086dfe8d57114d826721884a203099f1dafbd
+uploads/1786887426_gallery_20.jpg,JPG,"22.05 KB","IN USE",None,includes/upload_helper.php,No,58e924a72f7d2f8912a2cafe5dca1f152276645c5bd7d34e3e3a13f5ba82fe1c
+uploads/1786887440_gallery_21.jpg,JPG,"37.34 KB","IN USE",None,includes/upload_helper.php,No,bf9dea583c637fcad35f3f7af5611475691ea226cdee3c39aa1a8819ed8b7dc0
+uploads/1786887453_gallery_22.jpg,JPG,"30.78 KB","IN USE",None,includes/upload_helper.php,No,043eb63772cdcfdfaf6827d93b707fdd1cef4ceec6264d4404dbe91dacd6ee82
+uploads/1786887464_gallery_23.jpg,JPG,"36.56 KB","IN USE",None,includes/upload_helper.php,No,51a61abdab6505da8d2788e43a270df02f0b4d475cb094d47b1c39f8c03f15ad
+uploads/1786887479_gallery_24.jpg,JPG,"27.06 KB","IN USE",None,includes/upload_helper.php,No,1e2c1060dea41544ff0f48bd575df5dc0d4a7baa04b9fb829bab0e6c0f67cd36
+uploads/1786887492_gallery_25.jpg,JPG,"36.1 KB","IN USE",None,includes/upload_helper.php,No,80f38b5834d476036518fb2dbd2ed7f77e99b12b226328371dfebe5877ad46d5
+uploads/1787676496_1786885208_gallery_01.jpg,JPG,"40.95 KB",DUPLICATE,None,None,uploads/1786885208_gallery_01.jpg,2c84ab05f695b5dbec832366b321db35fba858be77f2a01961c768e87f5eb0b9
+uploads/announcements/.htaccess,HTACCESS,"0.1 KB","IN USE",None,"CHANGELOG.md; docs/RELEASE_NOTES.md; includes/quote_db_setup.php; includes/system_repair.php; includes/upload_helper.php",uploads/quotes/.htaccess,200ffd5050fc0b6b7c3b81922077e7d6bf01c686dc2e402bbf2b0ba376b16ea6
+uploads/announcements/announcement_01883aec73cedbfeed5e2a5a6cedec9e.png,PNG,"1.57 MB","POSSIBLY UNUSED",None,None,No,d210af3f94e95f2cd7e20c1e9d86b0daad328badb547832f2318d29b02c28e7c
+uploads/announcements/announcement_293e7013722871d99b9f5a53f9508632.png,PNG,"1.78 MB",DUPLICATE,None,None,uploads/announcements/announcement_c11d38d7bc16835d40a29ff730cf95fe.png,03412558ff7a63eb93217954f9bb9dd67e2ffe4c2d4e0bcb544256d2f4bdbef8
+uploads/announcements/announcement_c11d38d7bc16835d40a29ff730cf95fe.png,PNG,"1.78 MB",DUPLICATE,None,None,uploads/announcements/announcement_293e7013722871d99b9f5a53f9508632.png,03412558ff7a63eb93217954f9bb9dd67e2ffe4c2d4e0bcb544256d2f4bdbef8
+uploads/profiles/admin_10_3f66745762a986c88653150b6c879a86.png,PNG,"1.8 MB",DUPLICATE,None,None,uploads/profiles/profile_1_1791861406.png,dbd0cf825e07ec38aa4957b6a760b2a284f14fa5acb0e187e08a1fbd0fceab83
+uploads/profiles/admin_5_68c733c8f2a0f6c6961f033da2d33086.png,PNG,"2.16 MB","POSSIBLY UNUSED",None,None,No,1cec871cb86b0ccc2172204986dc8ef3250f8f37fdb428a3ceddf57ad1fc4479
+uploads/profiles/profile_13_1788700676.jpg,JPG,"62.05 KB",DUPLICATE,None,None,"uploads/profiles/profile_1_1790445750.jpg; uploads/team/member_1790445700_75aaec20.jpg; uploads/team/member_1790445703_e0954168.jpg",e3a005ce33aaef1397a82aa43afc597bb7c2e126dd6db0a1891930153a4a2f7a
+uploads/profiles/profile_1_1790445750.jpg,JPG,"62.05 KB",DUPLICATE,None,None,"uploads/profiles/profile_13_1788700676.jpg; uploads/team/member_1790445700_75aaec20.jpg; uploads/team/member_1790445703_e0954168.jpg",e3a005ce33aaef1397a82aa43afc597bb7c2e126dd6db0a1891930153a4a2f7a
+uploads/profiles/profile_1_1791861406.png,PNG,"1.8 MB",DUPLICATE,None,None,uploads/profiles/admin_10_3f66745762a986c88653150b6c879a86.png,dbd0cf825e07ec38aa4957b6a760b2a284f14fa5acb0e187e08a1fbd0fceab83
+uploads/projects/1786727699_tropical_8.jpg,JPG,"43.43 KB","POSSIBLY UNUSED",None,None,No,b8588273de4b2f62e866592bf7885cddfffa12782cc134a8cc5f6484981cc0c0
+uploads/projects/1786867719_project_01.jpg,JPG,"26.65 KB",DUPLICATE,None,None,"uploads/projects/1786867791_project_01.jpg; uploads/projects/1786869078_project_01.jpg; uploads/projects/1786869081_project_01.jpg",5be191bc26a3eabf2825257d15697338762aed054d3b922d271b4c51153bad52
+uploads/projects/1786867791_project_01.jpg,JPG,"26.65 KB",DUPLICATE,None,None,"uploads/projects/1786867719_project_01.jpg; uploads/projects/1786869078_project_01.jpg; uploads/projects/1786869081_project_01.jpg",5be191bc26a3eabf2825257d15697338762aed054d3b922d271b4c51153bad52
+uploads/projects/1786868354_project_02.jpg,JPG,"38.12 KB",DUPLICATE,None,None,"uploads/projects/1786868660_project_02.jpg; uploads/projects/1786868970_project_02.jpg; uploads/projects/1786869187_project_02.jpg",52f85070246d101f8834b0fae8addd1c1a8e005ed4e839c7387d38c162ee8e41
+uploads/projects/1786868660_project_02.jpg,JPG,"38.12 KB",DUPLICATE,None,None,"uploads/projects/1786868354_project_02.jpg; uploads/projects/1786868970_project_02.jpg; uploads/projects/1786869187_project_02.jpg",52f85070246d101f8834b0fae8addd1c1a8e005ed4e839c7387d38c162ee8e41
+uploads/projects/1786868970_project_02.jpg,JPG,"38.12 KB",DUPLICATE,None,None,"uploads/projects/1786868354_project_02.jpg; uploads/projects/1786868660_project_02.jpg; uploads/projects/1786869187_project_02.jpg",52f85070246d101f8834b0fae8addd1c1a8e005ed4e839c7387d38c162ee8e41
+uploads/projects/1786869078_project_01.jpg,JPG,"26.65 KB","IN USE",None,"includes/system_repair.php; includes/upload_helper.php","uploads/projects/1786867719_project_01.jpg; uploads/projects/1786867791_project_01.jpg; uploads/projects/1786869081_project_01.jpg",5be191bc26a3eabf2825257d15697338762aed054d3b922d271b4c51153bad52
+uploads/projects/1786869081_project_01.jpg,JPG,"26.65 KB",DUPLICATE,None,None,"uploads/projects/1786867719_project_01.jpg; uploads/projects/1786867791_project_01.jpg; uploads/projects/1786869078_project_01.jpg",5be191bc26a3eabf2825257d15697338762aed054d3b922d271b4c51153bad52
+uploads/projects/1786869187_project_02.jpg,JPG,"38.12 KB",DUPLICATE,None,None,"uploads/projects/1786868354_project_02.jpg; uploads/projects/1786868660_project_02.jpg; uploads/projects/1786868970_project_02.jpg",52f85070246d101f8834b0fae8addd1c1a8e005ed4e839c7387d38c162ee8e41
+uploads/projects/1786869288_project_03.jpg,JPG,"34.17 KB",DUPLICATE,None,None,uploads/projects/1786869292_project_03.jpg,fe1110587c8c7c27e7d0f8c1a85c46fed4828720e4e7fd5607913b83ae21930a
+uploads/projects/1786869292_project_03.jpg,JPG,"34.17 KB",DUPLICATE,None,None,uploads/projects/1786869288_project_03.jpg,fe1110587c8c7c27e7d0f8c1a85c46fed4828720e4e7fd5607913b83ae21930a
+uploads/projects/1786870369_project_04.jpg,JPG,"36.35 KB","POSSIBLY UNUSED",None,None,No,23bd6ff159f3ce50176e0dd4a522986bd49f4e5baefc45f2cc75eb22737ef6b6
+uploads/projects/1786870500_project_05.jpg,JPG,"40.88 KB","IN USE",None,"includes/system_repair.php; includes/upload_helper.php; index.php; project.php; projects.php; register.php",uploads/projects/1786870692_project_05.jpg,68906bcef5d556bfd2904e0f9e5e600e26bb027d56775a8cfcb989ea852b8c4b
+uploads/projects/1786870692_project_05.jpg,JPG,"40.88 KB",DUPLICATE,None,None,uploads/projects/1786870500_project_05.jpg,68906bcef5d556bfd2904e0f9e5e600e26bb027d56775a8cfcb989ea852b8c4b
+uploads/projects/1786879506_project_06.jpg,JPG,"29.62 KB",DUPLICATE,None,None,uploads/projects/1786879512_project_06.jpg,362d3874bb3fb59215cab1eded026477c5a4c2a7bb61abcc94360361266b9c4f
+uploads/projects/1786879512_project_06.jpg,JPG,"29.62 KB",DUPLICATE,None,None,uploads/projects/1786879506_project_06.jpg,362d3874bb3fb59215cab1eded026477c5a4c2a7bb61abcc94360361266b9c4f
+uploads/projects/1786884033_project_07.jpg,JPG,"55.86 KB","IN USE",None,"forgot_password.php; includes/upload_helper.php; login.php; reset_password.php",No,81bdcf13eec37824abd214a27648916924626d979e5a7a1a89ed79cc31775e61
+uploads/projects/1786884090_project_08.jpg,JPG,"37.19 KB","POSSIBLY UNUSED",None,None,No,7814cfd0da4e608b489eeeaaab45398da6c5255c97a76a16ca88c9f627525e99
+uploads/projects/1786884144_project_09.jpg,JPG,"36.78 KB","POSSIBLY UNUSED",None,None,No,9f43b04da057cf877dd77eb23f3e3dd8d9bf4a6f13d4731766dea4d25ba387be
+uploads/projects/1786884201_project_10.jpg,JPG,"29.19 KB","POSSIBLY UNUSED",None,None,No,8c797b7166d0dc30de159d0a80aface6374deb3834d7a666f8e3e38519f29482
+uploads/projects/1786884258_project_11.jpg,JPG,"40.71 KB","POSSIBLY UNUSED",None,None,No,cab78f88b49b230a1ee30cf8d04fd8602733063d657a81e93d096a9c892ad521
+uploads/projects/1786884314_project_12.jpg,JPG,"32.37 KB","POSSIBLY UNUSED",None,None,No,6276c561c444e350c0f93f547f3e67c28145cfeddae405c0806e0dd59f83696c
+uploads/projects/1786884374_project_13.jpg,JPG,"27.59 KB","POSSIBLY UNUSED",None,None,No,4561ea412be161c7f6811f1f06bf4203efe25c37d4fb439813cfe9841ce03bf3
+uploads/projects/1786884447_project_14.jpg,JPG,"30.25 KB","POSSIBLY UNUSED",None,None,No,a1794509de0f78b109330f5b63dd5d403a1f0563493a5201ba7b4bd85b0b54bd
+uploads/projects/1786884502_project_15.jpg,JPG,"56.13 KB","IN USE",None,admin/login.php,No,5341c7a02ba1d3811012bb8ac99485effd2661b6a461dadb6afe7a3d9c6e2cc4
+uploads/projects/1786884560_project_16.jpg,JPG,"23.78 KB","POSSIBLY UNUSED",None,None,No,c6b85f45e8f8bb53839a603d4eab195e28be43e331189202421524a1e4928ded
+uploads/projects/1786884614_project_17.jpg,JPG,"27.1 KB","POSSIBLY UNUSED",None,None,No,9a75335d4bf7e9d64be72eb64df86cc58a0a2bb9102654b2049edb9199116991
+uploads/projects/1786884677_project_18.jpg,JPG,"35.89 KB","POSSIBLY UNUSED",None,None,No,21b1d72eb6e654a59f8dbc0a0c7ded3631654c40b80b0f4b3c617a7bdd7916d7
+uploads/projects/1786884729_project_19.jpg,JPG,"37.09 KB","POSSIBLY UNUSED",None,None,No,ec15a1b802fd130130c2d156059a0bffcc8a72003299baf3f5dca39ea19fe8b3
+uploads/projects/1786884780_project_20.jpg,JPG,"41.67 KB","POSSIBLY UNUSED",None,None,No,0d2720cfb33ac16ce700ffb76f636b2873c97b0f83836fdbc784f1ed5030fa6b
+uploads/quotes/.htaccess,HTACCESS,"0.1 KB","IN USE",None,"CHANGELOG.md; docs/RELEASE_NOTES.md; includes/quote_db_setup.php; includes/system_repair.php; includes/upload_helper.php",uploads/announcements/.htaccess,200ffd5050fc0b6b7c3b81922077e7d6bf01c686dc2e402bbf2b0ba376b16ea6
+uploads/team/harsh.jpeg,JPEG,"132.64 KB","IN USE",None,"about.php; admin/team.php; includes/system_repair.php; includes/upload_helper.php",No,4fb20ee7f6b498889e11ce36ff3aa0848706f3d7ee2266509869d2536b91b307
+uploads/team/het.jpg,JPG,"54.08 KB","IN USE",None,"about.php; admin/team.php; includes/system_repair.php; includes/upload_helper.php",No,49bf3c94c7871c18990ae50a4d807fd8203658cc4ebfb1f3825d2fb03391c482
+uploads/team/member_1790445700_75aaec20.jpg,JPG,"62.05 KB",DUPLICATE,None,None,"uploads/profiles/profile_13_1788700676.jpg; uploads/profiles/profile_1_1790445750.jpg; uploads/team/member_1790445703_e0954168.jpg",e3a005ce33aaef1397a82aa43afc597bb7c2e126dd6db0a1891930153a4a2f7a
+uploads/team/member_1790445703_e0954168.jpg,JPG,"62.05 KB",DUPLICATE,None,None,"uploads/profiles/profile_13_1788700676.jpg; uploads/profiles/profile_1_1790445750.jpg; uploads/team/member_1790445700_75aaec20.jpg",e3a005ce33aaef1397a82aa43afc597bb7c2e126dd6db0a1891930153a4a2f7a

@@ -631,8 +631,8 @@ body.has-announcement-bar .quote-view-hero {
 
                     <?php if ($budgetEval['status'] === 'over' || $budgetEval['status'] === 'near'): ?>
                         <div style="background: #fffbeb; border-left: 3px solid #f59e0b; border: 1px solid #fef3c7; border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1rem;">
-                            <div style="display: flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; font-weight: 700; color: #92400e; margin-bottom: 0.35rem;">
-                                <span>💡</span>
+                            <div style="display: flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; font-weight: 600; color: #92400e; margin-bottom: 0.35rem;">
+                                <?php echo getUiLineIcon('bulb', 16); ?>
                                 <span>Budget-Aware Consultation Advisory</span>
                             </div>
                             <div style="font-size: 0.85rem; color: #78350f; line-height: 1.55;">

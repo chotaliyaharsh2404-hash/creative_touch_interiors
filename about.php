@@ -1,4 +1,4 @@
-<?php
+ <?php
 require_once 'includes/config.php';
 
 $page_title = 'Studio Story, Leadership & Architectural Philosophy — Creative Touch Interiors';
@@ -60,9 +60,6 @@ include 'includes/header.php';
         <div class="spatial-hero-scrim"></div>
         <div class="spatial-hero-content" style="padding: 1rem;">
             <div class="spatial-hero-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                </svg>
                 <span>Studio Heritage &bull; Surat, Gujarat</span>
             </div>
             <h1 class="spatial-hero-title" style="font-size: clamp(2.4rem, 5vw, 4rem); margin-bottom: 1rem; color: #0f172a;">
@@ -89,14 +86,9 @@ include 'includes/header.php';
 
                 <!-- Right: Studio Story & Real DB Statistics -->
                 <div class="spatial-about-content">
-                    <span class="spatial-about-badge">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                        </svg>
-                        Design Philosophy
-                    </span>
+                    <span class="spatial-about-badge">Design Philosophy</span>
 
-                    <h2 class="spatial-about-title" style="color: #0f172a !important;">The Art of Spatial Equilibrium</h2>
+                    <h2 class="spatial-about-title">The Art of Spatial Equilibrium</h2>
 
                     <p class="spatial-about-text">
                         <?php echo htmlspecialchars($about_story); ?>
@@ -109,29 +101,29 @@ include 'includes/header.php';
                     <!-- Real Database Animated Counters -->
                     <div class="spatial-stats-grid">
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="<?php echo max(15, $db_projects_count); ?>">
-                                <span style="color: #0f172a !important;"><?php echo max(15, $db_projects_count); ?></span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="<?php echo max(15, $db_projects_count); ?>">
+                                <span><?php echo max(15, $db_projects_count); ?></span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Curated Projects</div>
                         </div>
 
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="<?php echo max(25, $db_clients_count * 2); ?>">
-                                <span style="color: #0f172a !important;"><?php echo max(25, $db_clients_count * 2); ?></span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="<?php echo max(25, $db_clients_count * 2); ?>">
+                                <span><?php echo max(25, $db_clients_count * 2); ?></span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Discerning Clients</div>
                         </div>
 
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="5">
-                                <span style="color: #0f172a !important;">5</span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="5">
+                                <span>5</span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Years of Mastery</div>
                         </div>
 
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="10">
-                                <span style="color: #0f172a !important;">10</span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="10">
+                                <span>10</span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Design Disciplines</div>
                         </div>
@@ -153,7 +145,7 @@ include 'includes/header.php';
                 </p>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;">
+            <div class="about-pillars-grid">
                 <div style="background: var(--glass-bg-card); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); padding: 2.25rem 1.75rem;">
                     <div style="color: var(--color-bronze); font-size: 1.75rem; margin-bottom: 1rem; font-weight: 700;">01</div>
                     <h3 style="font-size: 1.25rem; color: #0f172a; margin-bottom: 0.65rem;">Circadian Lighting</h3>
@@ -200,15 +192,13 @@ include 'includes/header.php';
                 </p>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem; max-width: 960px; margin: 0 auto;">
+            <div class="about-team-grid">
                 <?php foreach ($team_members as $member): ?>
                     <div class="card" style="background: var(--glass-bg-card); border: 1px solid var(--glass-border); border-radius: var(--radius-2xl); overflow: hidden; box-shadow: var(--shadow-spatial-lg); transition: var(--transition-spatial);" onmouseover="this.style.borderColor='var(--color-bronze-border)';" onmouseout="this.style.borderColor='var(--glass-border)';">
                         <div style="aspect-ratio: 1/1; overflow: hidden; background: #eff6ff;">
                             <img src="<?php echo htmlspecialchars($member['photo'] ?: 'uploads/team/harsh.jpeg'); ?>" 
                                  alt="<?php echo htmlspecialchars($member['name']); ?>" 
-                                 style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(15%); transition: transform 0.5s ease;"
-                                 onmouseover="this.style.transform='scale(1.05)'; this.style.filter='grayscale(0%)';"
-                                 onmouseout="this.style.transform='scale(1)'; this.style.filter='grayscale(15%)';">
+                                 class="spatial-team-photo">
                         </div>
 
                         <div style="padding: 2.25rem 2rem;">

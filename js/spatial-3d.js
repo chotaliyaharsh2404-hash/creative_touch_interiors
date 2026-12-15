@@ -1744,7 +1744,6 @@
 
     // Initialize all modules when DOM is ready
     document.addEventListener('DOMContentLoaded', () => {
-        initCustomCursor();
         initNavigation();
         initHero3D();
         initAbout3D();

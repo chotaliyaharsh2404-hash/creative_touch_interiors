@@ -146,7 +146,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['action'])) {
                         if ($stmt->execute()) {
                             $success = "Staff account '$username' (" . getAdminRoleLabel($role) . ") created successfully!";
                         } else {
-                            $error = 'Failed to create administrator account: ' . $conn->error;
+                            error_log('Failed to create administrator account: ' . $conn->error);
+                            $error = 'Failed to create administrator account. Please try again.';
                         }
                     }
                 }

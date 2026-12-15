@@ -50,7 +50,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $stmt = $conn->prepare($sql);
             
             if ($stmt === false) {
-                $error = 'Database error: ' . $conn->error;
+                error_log('Register email check prepare failed: ' . $conn->error);
+                $error = 'Unable to process registration right now. Please try again.';
             } else {
                 $stmt->bind_param("s", $email);
                 $stmt->execute();
@@ -64,7 +65,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     $insert_stmt = $conn->prepare($insert_sql);
                     
                     if ($insert_stmt === false) {
-                        $error = 'Database error: ' . $conn->error;
+                        error_log('Register insert prepare failed: ' . $conn->error);
+                        $error = 'Unable to create account right now. Please try again.';
                     } else {
                         $insert_stmt->bind_param("ssssi", $name, $email, $hashed_password, $phone, $terms_agreed);
                         
@@ -567,93 +569,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             btn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>';
         }
     }
-
-    // 3D Cinematic Background
-    (function init3D() {
-        const canvas = document.getElementById('auth3dCanvas');
-        if (!canvas || typeof THREE === 'undefined') return;
-
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
-        camera.position.z = 24;
-
-        const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-
-        const geoGroup = new THREE.Group();
-        scene.add(geoGroup);
-
-        const icoGeo = new THREE.IcosahedronGeometry(7, 1);
-        const icoMat = new THREE.MeshBasicMaterial({
-            color: 0x2563eb,
-            wireframe: true,
-            transparent: true,
-            opacity: 0.18
-        });
-        const icoMesh = new THREE.Mesh(icoGeo, icoMat);
-        geoGroup.add(icoMesh);
-
-        const ringGeo1 = new THREE.TorusGeometry(10.5, 0.04, 16, 100);
-        const ringMat = new THREE.MeshBasicMaterial({ color: 0x3b82f6, transparent: true, opacity: 0.25 });
-        const ring1 = new THREE.Mesh(ringGeo1, ringMat);
-        ring1.rotation.x = Math.PI / 3;
-        geoGroup.add(ring1);
-
-        const ringGeo2 = new THREE.TorusGeometry(13, 0.03, 16, 100);
-        const ring2 = new THREE.Mesh(ringGeo2, ringMat);
-        ring2.rotation.y = Math.PI / 4;
-        geoGroup.add(ring2);
-
-        const particleCount = 140;
-        const particleGeo = new THREE.BufferGeometry();
-        const particlePos = new Float32Array(particleCount * 3);
-        for (let i = 0; i < particleCount * 3; i += 3) {
-            particlePos[i] = (Math.random() - 0.5) * 45;
-            particlePos[i + 1] = (Math.random() - 0.5) * 45;
-            particlePos[i + 2] = (Math.random() - 0.5) * 35;
-        }
-        particleGeo.setAttribute('position', new THREE.BufferAttribute(particlePos, 3));
-        const particleMat = new THREE.PointsMaterial({
-            color: 0x2563eb,
-            size: 0.12,
-            transparent: true,
-            opacity: 0.55
-        });
-        const particles = new THREE.Points(particleGeo, particleMat);
-        scene.add(particles);
-
-        let targetRotX = 0;
-        let targetRotY = 0;
-        window.addEventListener('mousemove', (e) => {
-            const mx = (e.clientX / window.innerWidth) - 0.5;
-            const my = (e.clientY / window.innerHeight) - 0.5;
-            targetRotX = my * 0.25;
-            targetRotY = mx * 0.35;
-        });
-
-        let clock = new THREE.Clock();
-        function animate() {
-            requestAnimationFrame(animate);
-            const delta = clock.getDelta();
-
-            geoGroup.rotation.y += 0.08 * delta;
-            geoGroup.rotation.x += 0.04 * delta;
-            particles.rotation.y -= 0.02 * delta;
-
-            geoGroup.rotation.x += (targetRotX - geoGroup.rotation.x) * 0.05;
-            geoGroup.rotation.y += (targetRotY - geoGroup.rotation.y) * 0.05;
-
-            renderer.render(scene, camera);
-        }
-        animate();
-
-        window.addEventListener('resize', () => {
-            camera.aspect = window.innerWidth / window.innerHeight;
-            camera.updateProjectionMatrix();
-            renderer.setSize(window.innerWidth, window.innerHeight);
-        });
-    })();
     </script>
 </body>
 </html>

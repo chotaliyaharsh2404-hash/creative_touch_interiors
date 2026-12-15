@@ -168,13 +168,8 @@ include 'includes/header.php';
     <section class="spatial-section" id="projects-showcase">
         <div class="container">
             <div class="spatial-section-header">
-                <span class="spatial-section-eyebrow">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                    </svg>
-                    Curated Spatial Portfolio
-                </span>
-                <h2 class="spatial-section-title" style="color: #0f172a !important;">Architectural Precision &amp; Crafted Living</h2>
+                <span class="spatial-section-eyebrow">Curated Spatial Portfolio</span>
+                <h2 class="spatial-section-title">Architectural Precision &amp; Crafted Living</h2>
                 <p class="spatial-section-desc">
                     Explore our signature portfolio of bespoke residential villas, luxury high-rises, and executive commercial headquarters across Gujarat and Western India.
                 </p>
@@ -248,13 +243,8 @@ include 'includes/header.php';
     <section class="spatial-section spatial-section-alt" id="services">
         <div class="container">
             <div class="spatial-section-header">
-                <span class="spatial-section-eyebrow">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                    </svg>
-                    Design Disciplines
-                </span>
-                <h2 class="spatial-section-title" style="color: #0f172a !important;">End-to-End Architectural Capabilities</h2>
+                <span class="spatial-section-eyebrow">Design Disciplines</span>
+                <h2 class="spatial-section-title">End-to-End Architectural Capabilities</h2>
                 <p class="spatial-section-desc">
                     From structural zoning and photorealistic 3D visualization to precision German cabinetry and turnkey civil execution.
                 </p>
@@ -270,15 +260,7 @@ include 'includes/header.php';
                         <span class="spatial-service-number"><?php echo $numStr; ?></span>
 
                         <div class="spatial-service-icon-box">
-                            <?php if (!empty($srv['icon']) && strpos($srv['icon'], '?') === false && mb_strlen($srv['icon']) <= 4): ?>
-                                <span><?php echo $srv['icon']; ?></span>
-                            <?php else: ?>
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-                                    <polyline points="2 17 12 22 22 17"></polyline>
-                                    <polyline points="2 12 12 17 22 12"></polyline>
-                                </svg>
-                            <?php endif; ?>
+                            <?php echo getServiceLineIcon($srv['category'] ?? '', $srv['slug'] ?? '', 22); ?>
                         </div>
 
                         <h3 class="spatial-service-title"><?php echo htmlspecialchars($srv['title']); ?></h3>
@@ -322,14 +304,9 @@ include 'includes/header.php';
 
                 <!-- Right: Content & Real DB Animated Stats -->
                 <div class="spatial-about-content">
-                    <span class="spatial-about-badge">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                        </svg>
-                        Architectural Studio
-                    </span>
+                    <span class="spatial-about-badge">Architectural Studio</span>
 
-                    <h2 class="spatial-about-title" style="color: #0f172a !important;">Turning Ideas Into Beautiful Spaces</h2>
+                    <h2 class="spatial-about-title">Turning Ideas Into Beautiful Spaces</h2>
 
                     <p class="spatial-about-text">
                         Creative Touch Interiors was founded on the philosophy that architectural excellence arises from the disciplined interplay of natural light, acoustic harmony, and authentic Indian materiality. Directed by principal architect <strong>Harsh Chotaliya</strong> and interior designer <strong>Het Rana</strong>, our practice crafts enduring environments that honor how discerning clients live and work.
@@ -338,29 +315,29 @@ include 'includes/header.php';
                     <!-- Real Database Values for Statistics -->
                     <div class="spatial-stats-grid">
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="<?php echo max(15, $db_projects_count); ?>">
-                                <span style="color: #0f172a !important;"><?php echo max(15, $db_projects_count); ?></span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="<?php echo max(15, $db_projects_count); ?>">
+                                <span><?php echo max(15, $db_projects_count); ?></span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Curated Projects</div>
                         </div>
 
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="<?php echo max(25, $db_clients_count * 2); ?>">
-                                <span style="color: #0f172a !important;"><?php echo max(25, $db_clients_count * 2); ?></span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="<?php echo max(25, $db_clients_count * 2); ?>">
+                                <span><?php echo max(25, $db_clients_count * 2); ?></span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Discerning Clients</div>
                         </div>
 
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="5">
-                                <span style="color: #0f172a !important;">5</span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="5">
+                                <span>5</span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Years of Mastery</div>
                         </div>
 
                         <div class="spatial-stat-card">
-                            <div class="spatial-stat-number" style="color: #0f172a !important;" data-target="10">
-                                <span style="color: #0f172a !important;">10</span><span class="plus" style="color: #2563eb !important;">+</span>
+                            <div class="spatial-stat-number tabular-nums" data-target="10">
+                                <span>10</span><span class="plus">+</span>
                             </div>
                             <div class="spatial-stat-label">Design Disciplines</div>
                         </div>
@@ -383,13 +360,8 @@ include 'includes/header.php';
     <section class="spatial-section spatial-section-alt" id="process">
         <div class="container">
             <div class="spatial-section-header">
-                <span class="spatial-section-eyebrow">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                    </svg>
-                    Methodology
-                </span>
-                <h2 class="spatial-section-title" style="color: #0f172a !important;">The Architectural Lifecycle</h2>
+                <span class="spatial-section-eyebrow">Methodology</span>
+                <h2 class="spatial-section-title">The Architectural Lifecycle</h2>
                 <p class="spatial-section-desc">
                     A rigorous six-stage development workflow engineered to bring clarity, punctuality, and artistic perfection to every bespoke estate.
                 </p>
@@ -447,13 +419,8 @@ include 'includes/header.php';
     <section class="spatial-section" id="testimonials">
         <div class="container">
             <div class="spatial-section-header">
-                <span class="spatial-section-eyebrow">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                    </svg>
-                    Verified Client Experiences
-                </span>
-                <h2 class="spatial-section-title" style="color: #0f172a !important;">Words of Trust &amp; Craftsmanship</h2>
+                <span class="spatial-section-eyebrow">Verified Client Experiences</span>
+                <h2 class="spatial-section-title">Words of Trust &amp; Craftsmanship</h2>
             </div>
 
             <div class="spatial-carousel-container">
@@ -503,8 +470,6 @@ include 'includes/header.php';
     <section class="spatial-section spatial-section-alt" style="padding: 6rem 0;">
         <div class="container">
             <div class="card" style="background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 60%, #2563eb 100%); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: var(--radius-2xl); padding: 4.5rem 3rem; text-align: center; box-shadow: 0 20px 45px rgba(29, 78, 216, 0.25); position: relative; overflow: hidden;">
-                <div style="position: absolute; top: -50px; right: -50px; width: 220px; height: 220px; background: rgba(255, 255, 255, 0.12); filter: blur(50px); border-radius: 50%;"></div>
-                <div style="position: absolute; bottom: -50px; left: -50px; width: 220px; height: 220px; background: rgba(96, 165, 250, 0.2); filter: blur(50px); border-radius: 50%;"></div>
 
                 <span class="spatial-section-eyebrow" style="margin-bottom: 1rem; color: #bfdbfe;">Instant Architectural Estimation</span>
                 <h2 style="font-size: clamp(2.2rem, 4vw, 3.5rem); color: #ffffff; margin-bottom: 1.25rem;">

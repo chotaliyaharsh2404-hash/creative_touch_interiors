@@ -295,3 +295,94 @@ function ensure_upload_directory_protection() {
         @file_put_contents($htaccessPath, $htaccessContent);
     }
 }
+
+/**
+ * Validates and securely uploads a quote attachment (JPG, PNG, WEBP, or PDF up to 10 MB).
+ */
+function secure_upload_quote_attachment($file) {
+    $maxBytes = 10 * 1024 * 1024; // 10 MB
+    if (!is_array($file) || !isset($file['error']) || $file['error'] !== UPLOAD_ERR_OK) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Failed to save uploaded attachment file.'];
+    }
+    if (empty($file['size']) || $file['size'] > $maxBytes) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Attachment size exceeds the maximum 10MB limit.'];
+    }
+    $tmpPath = $file['tmp_name'] ?? '';
+    $isValidUpload = is_uploaded_file($tmpPath) || (defined('CLI_TEST_MODE') && CLI_TEST_MODE && file_exists($tmpPath));
+    if (empty($tmpPath) || !$isValidUpload || !file_exists($tmpPath)) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Failed to save uploaded attachment file.'];
+    }
+
+    $origName = $file['name'] ?? '';
+    if (strpos($origName, "\0") !== false) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Invalid attachment format.'];
+    }
+    $nameParts = explode('.', strtolower($origName));
+    if (count($nameParts) < 2) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Invalid attachment format.'];
+    }
+    array_shift($nameParts);
+    foreach ($nameParts as $part) {
+        if (in_array(trim($part), SECURE_DANGEROUS_EXTENSIONS, true)) {
+            return ['success' => false, 'filepath' => null, 'error' => 'Invalid attachment format.'];
+        }
+    }
+
+    $origExt = strtolower(pathinfo($origName, PATHINFO_EXTENSION));
+    if (!in_array($origExt, ['jpg', 'jpeg', 'png', 'webp', 'pdf'], true)) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Invalid attachment format. Only JPG, PNG, WEBP images and PDF files are allowed.'];
+    }
+
+    $finfo = @finfo_open(FILEINFO_MIME_TYPE);
+    $realMime = $finfo ? @finfo_file($finfo, $tmpPath) : '';
+    if ($finfo) {
+        @finfo_close($finfo);
+    }
+
+    if ($realMime === 'application/pdf') {
+        if ($origExt !== 'pdf') {
+            return ['success' => false, 'filepath' => null, 'error' => 'Invalid attachment format.'];
+        }
+        $fh = @fopen($tmpPath, 'rb');
+        $header = $fh ? @fread($fh, 5) : '';
+        if ($fh) {
+            @fclose($fh);
+        }
+        if ($header !== '%PDF-') {
+            return ['success' => false, 'filepath' => null, 'error' => 'The uploaded file is not a valid PDF document.'];
+        }
+        $safeExt = 'pdf';
+    } elseif (array_key_exists($realMime, SECURE_ALLOWED_MIMES)) {
+        $imageInfo = @getimagesize($tmpPath);
+        if ($imageInfo === false || empty($imageInfo[0]) || empty($imageInfo[1])) {
+            return ['success' => false, 'filepath' => null, 'error' => 'The uploaded file is not a valid image.'];
+        }
+        $safeExt = ($realMime === 'image/jpeg') ? (($origExt === 'jpeg') ? 'jpeg' : 'jpg') : ($realMime === 'image/png' ? 'png' : 'webp');
+    } else {
+        return ['success' => false, 'filepath' => null, 'error' => 'Invalid attachment format. Only JPG, PNG, WEBP images and PDF files are allowed.'];
+    }
+
+    try {
+        $randomHex = bin2hex(random_bytes(16));
+    } catch (\Exception $e) {
+        $randomHex = bin2hex(openssl_random_pseudo_bytes(16));
+    }
+
+    $projectRoot = dirname(__DIR__);
+    $targetDir = $projectRoot . DIRECTORY_SEPARATOR . 'uploads' . DIRECTORY_SEPARATOR . 'quotes';
+    if (!is_dir($targetDir)) {
+        @mkdir($targetDir, 0755, true);
+    }
+    ensure_upload_directory_protection();
+
+    $safeFilename = 'quote_doc_' . $randomHex . '.' . $safeExt;
+    $fullDiskPath = $targetDir . DIRECTORY_SEPARATOR . $safeFilename;
+
+    $moved = is_uploaded_file($tmpPath) ? @move_uploaded_file($tmpPath, $fullDiskPath) : (defined('CLI_TEST_MODE') && CLI_TEST_MODE ? @copy($tmpPath, $fullDiskPath) : false);
+    if (!$moved || !file_exists($fullDiskPath)) {
+        return ['success' => false, 'filepath' => null, 'error' => 'Failed to save uploaded attachment file.'];
+    }
+    @chmod($fullDiskPath, 0644);
+
+    return ['success' => true, 'filepath' => 'uploads/quotes/' . $safeFilename, 'error' => null];
+}

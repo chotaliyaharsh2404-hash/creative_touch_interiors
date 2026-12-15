@@ -33,7 +33,8 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                 if ($stmt->execute()) {
                     $success = "Consultation session scheduled successfully!";
                 } else {
-                    $error = "Failed to record consultation: " . $conn->error;
+                    error_log("Failed to record consultation: " . $conn->error);
+                    $error = "Failed to record consultation. Please try again.";
                 }
             }
         }

@@ -146,11 +146,11 @@ include 'includes/header.php';
                                         <div style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; z-index: 1;">
                                             <div style="width: 52px; height: 52px; border-radius: 50%; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.25); display: flex; align-items: center; justify-content: center; color: #ffffff;">
                                                 <?php if ($ann['type'] === 'promotion'): ?>
-                                                    <span style="font-size: 1.5rem;">🎉</span>
+                                                    <?php echo getUiLineIcon('tag', 22); ?>
                                                 <?php elseif ($ann['type'] === 'update'): ?>
-                                                    <span style="font-size: 1.5rem;">📢</span>
+                                                    <?php echo getUiLineIcon('megaphone', 22); ?>
                                                 <?php else: ?>
-                                                    <span style="font-size: 1.5rem;">✨</span>
+                                                    <?php echo getUiLineIcon('layers', 22); ?>
                                                 <?php endif; ?>
                                             </div>
                                             <span style="color: rgba(255, 255, 255, 0.85); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em;">Creative Touch Studio</span>

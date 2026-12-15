@@ -1,7 +1,7 @@
     <!-- Luxury Architectural Footer -->
     <footer class="footer" role="contentinfo" style="background: #091124; border-top: 1px solid #1e293b; padding: 5rem 0 2rem; position: relative; z-index: 10;">
         <div class="container">
-            <div class="footer-grid" style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 3rem; margin-bottom: 4rem;">
+            <div class="footer-grid">
                 
                 <!-- Column 1: Brand & Architectural Philosophy -->
                 <div>
@@ -21,13 +21,13 @@
                         Bespoke architectural interiors combining sensory materiality, German engineering, and timeless spatial equilibrium. Private estates and turnkey flagships in Surat, Gujarat.
                     </p>
                     <div style="display: flex; gap: 0.75rem; align-items: center;">
-                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" style="width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.05); border: 1px solid #1e293b; display: flex; align-items: center; justify-content: center; color: #94a3b8; transition: var(--transition-fast);" onmouseover="this.style.borderColor='#0057FF'; this.style.color='#0057FF';" onmouseout="this.style.borderColor='#1e293b'; this.style.color='#94a3b8';">
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="footer-social-link">
                             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                         </a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" style="width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.05); border: 1px solid #1e293b; display: flex; align-items: center; justify-content: center; color: #94a3b8; transition: var(--transition-fast);" onmouseover="this.style.borderColor='#0057FF'; this.style.color='#0057FF';" onmouseout="this.style.borderColor='#1e293b'; this.style.color='#94a3b8';">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="footer-social-link">
                             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                         </a>
-                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" style="width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.05); border: 1px solid #1e293b; display: flex; align-items: center; justify-content: center; color: #94a3b8; transition: var(--transition-fast);" onmouseover="this.style.borderColor='#0057FF'; this.style.color='#0057FF';" onmouseout="this.style.borderColor='#1e293b'; this.style.color='#94a3b8';">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="footer-social-link">
                             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
                         </a>
                     </div>
@@ -35,36 +35,36 @@
 
                 <!-- Column 2: Navigation -->
                 <div>
-                    <h4 style="color: #ffffff; font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 1.5rem;">
+                    <h4 style="color: #ffffff; font-family: var(--font-body); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 1.25rem;">
                         Architecture
                     </h4>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.85rem; font-size: 0.9rem; color: #94a3b8;">
-                        <li><a href="index.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Studio Overview</a></li>
-                        <li><a href="about.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Philosophy &amp; Team</a></li>
-                        <li><a href="projects.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Signature Portfolio</a></li>
-                        <li><a href="gallery.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Design Lookbook</a></li>
-                        <li><a href="blog.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Editorial Magazine</a></li>
-                        <li><a href="announcements.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Announcements &amp; Offers</a></li>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; color: #94a3b8;">
+                        <li><a href="index.php" class="footer-nav-link">Studio Overview</a></li>
+                        <li><a href="about.php" class="footer-nav-link">Philosophy &amp; Team</a></li>
+                        <li><a href="projects.php" class="footer-nav-link">Signature Portfolio</a></li>
+                        <li><a href="gallery.php" class="footer-nav-link">Design Lookbook</a></li>
+                        <li><a href="blog.php" class="footer-nav-link">Editorial Magazine</a></li>
+                        <li><a href="announcements.php" class="footer-nav-link">Announcements &amp; Offers</a></li>
                     </ul>
                 </div>
 
                 <!-- Column 3: Capabilities -->
                 <div>
-                    <h4 style="color: #ffffff; font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 1.5rem;">
+                    <h4 style="color: #ffffff; font-family: var(--font-body); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 1.25rem;">
                         Capabilities
                     </h4>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.85rem; font-size: 0.9rem; color: #94a3b8;">
-                        <li><a href="services.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Turnkey Residential</a></li>
-                        <li><a href="services.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">German Modular Kitchens</a></li>
-                        <li><a href="services.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Acoustic Master Suites</a></li>
-                        <li><a href="services.php" style="color: #94a3b8; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#0057FF';" onmouseout="this.style.color='#94a3b8';">Corporate Workspaces</a></li>
-                        <li><a href="consultation.php" style="color: #0057FF; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">Custom Estimation &rarr;</a></li>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; color: #94a3b8;">
+                        <li><a href="services.php" class="footer-nav-link">Turnkey Residential</a></li>
+                        <li><a href="services.php" class="footer-nav-link">German Modular Kitchens</a></li>
+                        <li><a href="services.php" class="footer-nav-link">Acoustic Master Suites</a></li>
+                        <li><a href="services.php" class="footer-nav-link">Corporate Workspaces</a></li>
+                        <li><a href="consultation.php" style="color: #3b82f6; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">Custom Estimation &rarr;</a></li>
                     </ul>
                 </div>
 
                 <!-- Column 4: Studio Contact & Visit -->
                 <div>
-                    <h4 style="color: #ffffff; font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 1.5rem;">
+                    <h4 style="color: #ffffff; font-family: var(--font-body); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 1.25rem;">
                         Studio Hours
                     </h4>
                     <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.25rem;">
